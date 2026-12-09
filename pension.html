@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 국민연금 보험료 계산기 — 직장인 본인 5.00% · 지역가입자 10%(법 원문)</title>
+<meta name="description" content="2027년 국민연금 보험료율은 직장인 본인 몫 기준소득월액의 1만분의 500(5.00%), 지역가입자 1천분의 100(10%). 월소득을 넣으면 2026년 대비 얼마 더 내는지 계산합니다.">
+<meta property="og:title" content="2027 국민연금 보험료 계산기 — 직장인 본인 5.00% · 지역가입자 10%(법 원문)">
+<meta property="og:description" content="2027년 국민연금 보험료율은 직장인 본인 몫 기준소득월액의 1만분의 500(5.00%), 지역가입자 1천분의 100(10%). 월소득을 넣으면 2026년 대비 얼마 더 내는지 계산합니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/pension.html">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>2027 국민연금 보험료 계산기</h1>
+<p class="lead">2027년 직장인(사업장가입자) 본인 몫은 기준소득월액의 <b>1만분의 500(5.00%)</b>, 회사도 같은 몫을 냅니다. 지역 · 임의 · 임의계속가입자는 <b>1천분의 100(10%)</b>입니다.</p>
+
+<div class="card calc">
+<label for="k">가입 종류</label>
+<select id="k"><option value="w">직장인(사업장가입자) — 본인 몫</option><option value="r">지역 · 임의 · 임의계속가입자</option></select>
+<label for="m">기준소득월액(원)</label><input id="m" inputmode="numeric" value="3000000">
+<div class="out" id="o"></div>
+<p class="note">기준소득월액의 상한 · 하한, 고지서 끝자리 처리는 이 계산에 넣지 않았습니다(이 원문 줄에 없음). 원 아래는 버려서 보였습니다.</p>
+</div>
+
+<h2>해마다 오르는 비율(부칙 원문)</h2>
+<div class="scroll"><table>
+<tr><th>연도</th><th>직장인 본인 몫<br>(회사도 같음)</th><th>지역 · 임의 · 임의계속</th></tr>
+<tr><td>2026</td><td>1만분의 475 (4.75%)</td><td>1천분의 95 (9.5%)</td></tr>
+<tr><td><b>2027</b></td><td><b>1만분의 500 (5.00%)</b></td><td><b>1천분의 100 (10%)</b></td></tr>
+<tr><td>2028</td><td>1만분의 525 (5.25%)</td><td>1천분의 105 (10.5%)</td></tr>
+<tr><td>2029</td><td>1만분의 550 (5.50%)</td><td>—</td></tr>
+<tr><td>2030</td><td>1만분의 575 (5.75%)</td><td>—</td></tr>
+<tr><td>2031</td><td>1만분의 600 (6.00%)</td><td>—</td></tr>
+<tr><td>2032</td><td>1만분의 625 (6.25%)</td><td>1천분의 125 (12.5%)</td></tr>
+<tr><td>2033~</td><td>1천분의 65 (6.5%) — 본문 제88조③</td><td>1천분의 130 (13%) — 본문 제88조④</td></tr>
+</table></div>
+<p style="font-size:14px;color:#5b6170">'—' 칸은 옮겨 적은 원문 메모에 그 해 숫자를 적지 않은 칸입니다(지어 넣지 않음).</p>
+
+<div class="src"><b>근거</b><br>
+「국민연금법」 부칙 &lt;법률 제20903호, 2025. 4. 2.&gt; 제4조(연금보험료에 관한 특례) ① <q>… 2026년부터 2032년까지는 기준소득월액에 다음 각 호의 해당 연도의 비율을 곱한 금액으로 한다. 1. 2026년은 1만분의 475 2. 2027년은 1만분의 500 …</q>
+② 지역가입자 등 <q>1. 2026년은 1천분의 95 2. 2027년은 1천분의 100 3. 2028년은 1천분의 105 … 7. 2032년은 1천분의 125</q><br>
+같은 법 제88조③ 사업장가입자 기여금 · 부담금 각각 기준소득월액의 1천분의 65 · ④ 지역가입자 등 1천분의 130.
+<a href="https://www.law.go.kr/법령/국민연금법" rel="noopener">원문</a></div>
+
+<script>
+function calc(){var k=document.getElementById('k').value,m=val('m');
+var a=k==='w'?[475/10000,500/10000]:[95/1000,100/1000];
+var p26=Math.floor(m*a[0]),p27=Math.floor(m*a[1]);
+var h='<div class="big">'+won(p27)+' / 월</div>'+line('2027년 식',num(m)+' × '+(k==='w'?'500/10,000':'100/1,000'))+line('2026년',won(p26))+line('차이',sign(p27-p26))+line('1년(12달) 차이',sign((p27-p26)*12));
+if(k==='w')h+=line('회사 몫(같은 비율)',won(p27));
+document.getElementById('o').innerHTML=h;}
+['k','m'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 국가법령정보센터의 법령 · 고시 원문에서 옮겼고(원문 확인 2026-12-09), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a> · 영상 : <a href="https://www.youtube.com/channel/UCL3oiNB5OxQGvV2aPE33taA" rel="noopener">유튜브 「물건의 속사정」</a></p>
+</footer>
+</body>
+</html>

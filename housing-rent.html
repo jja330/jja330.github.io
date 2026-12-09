@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 주거급여 기준임대료 표 — 급지 · 가구원 수별(국토교통부고시 원문)</title>
+<meta name="description" content="2027년 주거급여 기준임대료(1급지 서울 · 2급지 경기·인천 · 3급지 · 4급지)와 2026년 대비 오른 폭, 수선유지급여 수선비용을 고시 원문 숫자로 보여 줍니다.">
+<meta property="og:title" content="2027 주거급여 기준임대료 표 — 급지 · 가구원 수별(국토교통부고시 원문)">
+<meta property="og:description" content="2027년 주거급여 기준임대료(1급지 서울 · 2급지 경기·인천 · 3급지 · 4급지)와 2026년 대비 오른 폭, 수선유지급여 수선비용을 고시 원문 숫자로 보여 줍니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/housing-rent.html">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>2027 주거급여 기준임대료</h1>
+<p class="lead">2027년 1월 1일부터 쓰는 임차급여 기준임대료입니다(원/월). 급지와 가구원 수를 고르세요.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="g">급지</label><select id="g"><option value="0">1급지(서울)</option><option value="1">2급지(경기·인천)</option><option value="2">3급지(광역·세종·수도권 외 특례시)</option><option value="3">4급지(그 외 지역)</option></select></div>
+<div><label for="n">가구원 수</label><select id="n"><option value="0">1인</option><option value="1">2인</option><option value="2">3인</option><option value="3">4인</option><option value="4">5인</option><option value="5">6인</option><option value="6">7인</option></select></div>
+</div>
+<div class="out" id="o"></div>
+<p class="note">이 값은 '기준임대료'입니다. 실제 임차급여는 「주거급여 실시에 관한 고시」의 계산으로 정해지며 이 사이트는 그 계산을 하지 않습니다.
+7인 가구는 원문대로 6인 값과 같습니다. 8~9인은 6인 값에 10% 가산(원문).</p>
+</div>
+
+<h2>전체 표 (원/월)</h2>
+<div class="scroll"><table id="tb"></table></div>
+
+<h2>수선유지급여 — 보수범위별 수선비용 (2026 · 2027 같음)</h2>
+<div class="scroll"><table>
+<tr><th></th><th>경보수</th><th>중보수</th><th>대보수</th></tr>
+<tr><td>수선비용</td><td>590만원</td><td>1,095만원</td><td>1,601만원</td></tr>
+<tr><td>수선주기</td><td>3년</td><td>5년</td><td>7년</td></tr>
+</table></div>
+<p style="font-size:14px">소득인정액이 생계급여 선정기준 이하이면 수선비용의 100%, 생계급여 선정기준 초과 ~ 중위소득 40% 이하이면 90%, 중위소득 40% 초과 ~ 48% 이하이면 80% 지원(원문).</p>
+
+<div class="src"><b>근거</b><br>
+「2027년 주거급여 선정기준 및 최저보장수준」 [시행 2027. 1. 1.] 국토교통부고시 제2026-455호(2026. 8. 31.) 2. 가. 임차급여 · 나. 수선유지급여
+<a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000284670" rel="noopener">원문</a><br>
+「2026년 주거급여 선정기준 및 최저보장수준」 국토교통부고시 제2025-506호
+<a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000264366" rel="noopener">원문</a><br>
+급지 이름은 원문 표 머리 그대로 옮겼습니다.</div>
+
+<script>
+var R26=[[369000,300000,247000,212000],[414000,335000,275000,238000],[492000,401000,327000,283000],[571000,463000,381000,329000],[591000,479000,394000,340000],[699000,568000,463000,402000]];
+var R27=[[381000,313000,259000,234000],[431000,352000,291000,265000],[514000,422000,347000,318000],[596000,488000,403000,369000],[618000,505000,418000,382000],[731000,599000,492000,452000]];
+var G=['1급지(서울)','2급지(경기·인천)','3급지','4급지'];
+function calc(){var g=Number(document.getElementById('g').value),n=Math.min(5,Number(document.getElementById('n').value));
+var a=R26[n][g],b=R27[n][g];
+document.getElementById('o').innerHTML='<div class="big">'+won(b)+' / 월</div>'+line('2026년',won(a))+line('오른 폭(빼기)',sign(b-a));}
+['g','n'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+var t='<tr><th>가구원</th>'+G.map(function(x){return '<th>'+x+'<br>2026 → 2027</th>'}).join('')+'</tr>';
+for(var i=0;i<6;i++){t+='<tr><td>'+(i+1)+'인</td>'+[0,1,2,3].map(function(g){return '<td>'+num(R26[i][g])+' → <b>'+num(R27[i][g])+'</b></td>'}).join('')+'</tr>';}
+document.getElementById('tb').innerHTML=t;
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 국가법령정보센터의 법령 · 고시 원문에서 옮겼고(원문 확인 2026-12-09), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a> · 영상 : <a href="https://www.youtube.com/channel/UCL3oiNB5OxQGvV2aPE33taA" rel="noopener">유튜브 「물건의 속사정」</a></p>
+</footer>
+</body>
+</html>

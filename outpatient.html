@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>건강보험 외래 300회 계산기 — 2027년부터 1년 365회 → 300회(시행령 원문)</title>
+<meta name="description" content="2027년 1월 1일부터 연간 외래진료 횟수가 300회를 넘으면 그 넘은 외래진료는 요양급여비용 총액의 100분의 90을 부담합니다(지금 365회). 내 1년 외래 횟수를 넣어 확인해 보세요.">
+<meta property="og:title" content="건강보험 외래 300회 계산기 — 2027년부터 1년 365회 → 300회(시행령 원문)">
+<meta property="og:description" content="2027년 1월 1일부터 연간 외래진료 횟수가 300회를 넘으면 그 넘은 외래진료는 요양급여비용 총액의 100분의 90을 부담합니다(지금 365회). 내 1년 외래 횟수를 넣어 확인해 보세요.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/outpatient.html">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>건강보험 외래 300회 계산기</h1>
+<p class="lead">2027년 1월 1일부터 <b>연간 외래진료 횟수가 300회를 넘는 사람</b>은 <b>그 넘은 외래진료</b>에 대해 요양급여비용 총액의 <b>100분의 90</b>을 부담합니다. 지금 판은 같은 자리가 365회입니다.</p>
+
+<div class="card calc">
+<label for="v">1년 외래진료 횟수(회)</label><input id="v" inputmode="numeric" value="120">
+<div class="out" id="o"></div>
+<p class="note">넘은 진료만 100분의 90입니다(1년 진료 전부가 아님). 아동 · 임산부 등은 빠집니다(아래). 어떤 진료가 횟수에 들어가는지, 진료비가 얼마인지는 이 원문 줄에 없어 계산하지 않습니다.</p>
+</div>
+
+<h2>빠지는 사람 (같은 호 단서)</h2>
+<ul>
+<li>「아동복지법」에 따른 아동</li>
+<li>「모자보건법」에 따른 임산부</li>
+<li>다음 사람 가운데 <b>보건복지부장관이 정하여 고시하는 사람</b> : 「장애인복지법」에 따른 장애인 · 희귀난치성질환등을 가진 사람 · 중증질환자 · 그 밖에 이에 준하는 사람으로서 불가피하게 연간 300회를 초과하는 외래진료가 필요한 사람</li>
+</ul>
+
+<div class="src"><b>근거</b><br>
+「국민건강보험법 시행령」 일부개정령 대통령령 제36675호(2026. 9. 15. 공포) — <q>별표 2 제5호의2 각 목 외의 부분 본문 및 같은 호 다목4) 중 "365회"를 각각 "300회"로 한다.</q>
+부칙 제1조 <q>2. 별표 2 제5호의2의 개정규정: 2027년 1월 1일</q>
+<a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=289701" rel="noopener">개정문</a><br>
+별표 2 제5호의2 [시행 2027. 1. 1.] — <q>연간 외래진료 횟수가 300회를 초과하는 사람은 그 초과 외래진료에 대한 요양급여비용 총액의 100분의 90을 부담한다.</q>
+<a href="https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20270101" rel="noopener">원문</a></div>
+
+<script>
+function calc(){var v=Math.max(0,Math.round(val('v')));var o27=Math.max(0,v-300),o26=Math.max(0,v-365);
+var h='<div class="big">'+(o27>0?'300회 넘음 : '+num(o27)+'회':'300회 안 넘음')+'</div>'+line('한 달 평균(계산)',(v/12).toFixed(1)+'회 ('+num(v)+' ÷ 12)')+line('2027년 기준 넘은 횟수',num(o27)+'회 ('+num(v)+' − 300)')+line('지금(365회) 기준 넘은 횟수',num(o26)+'회');
+if(o27>0)h+=line('넘은 '+num(o27)+'회의 외래진료','요양급여비용 총액의 100분의 90 부담');
+document.getElementById('o').innerHTML=h;}
+document.getElementById('v').addEventListener('input',calc);calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 국가법령정보센터의 법령 · 고시 원문에서 옮겼고(원문 확인 2026-12-09), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a> · 영상 : <a href="https://www.youtube.com/channel/UCL3oiNB5OxQGvV2aPE33taA" rel="noopener">유튜브 「물건의 속사정」</a></p>
+</footer>
+</body>
+</html>

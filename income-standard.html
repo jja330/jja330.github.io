@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 기준 중위소득 · 생계급여 · 주거급여 선정기준표 — 1~7인 가구(고시 원문)</title>
+<meta name="description" content="2027년 기준 중위소득 4인 6,929,885원, 생계급여 4인 2,217,563원, 주거급여 선정기준 4인 3,326,345원. 가구원 수를 고르면 2026년과 비교해 보여 줍니다.">
+<meta property="og:title" content="2027 기준 중위소득 · 생계급여 · 주거급여 선정기준표 — 1~7인 가구(고시 원문)">
+<meta property="og:description" content="2027년 기준 중위소득 4인 6,929,885원, 생계급여 4인 2,217,563원, 주거급여 선정기준 4인 3,326,345원. 가구원 수를 고르면 2026년과 비교해 보여 줍니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/income-standard.html">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>2027 기준 중위소득 · 생계급여 · 주거급여 선정기준</h1>
+<p class="lead">2027년 1월 1일부터 쓰는 값입니다(원/월). 가구원 수를 고르면 2026년 값과 차이를 보여 줍니다.</p>
+
+<div class="card calc">
+<label for="n">가구원 수</label>
+<select id="n"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option></select>
+<div class="out" id="o"></div>
+<p class="note">이 값은 '선정기준(이하)' 줄입니다. 실제로 받는 금액은 소득인정액 등 각 급여의 계산 방식으로 정해지며, 이 사이트는 그 계산을 하지 않습니다.</p>
+</div>
+
+<h2>전체 표 (원/월)</h2>
+<div class="scroll"><table id="tb"></table></div>
+
+<div class="src"><b>근거</b><br>
+「기준 중위소득, 생계급여ㆍ의료급여의 수급자 선정기준 및 최저보장수준」 [시행 2027. 1. 1.] 보건복지부고시 제2026-157호(2026. 7. 29.) 제2조① · 제3조①
+<a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000283464" rel="noopener">원문</a><br>
+「2026년 기준 중위소득 및 생계·의료급여 선정기준과 최저보장수준」 보건복지부고시 제2025-135호
+<a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000262584" rel="noopener">원문</a><br>
+「2027년 주거급여 선정기준 및 최저보장수준」 국토교통부고시 제2026-455호(2026. 8. 31.) 1. 주거급여 선정기준
+<a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000284670" rel="noopener">원문</a> ·
+2026년 판 국토교통부고시 제2025-506호 <a href="https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000264366" rel="noopener">원문</a><br>
+주거급여 8인 가구 : <q>7인 가구 기준과 6인 가구 기준의 차이를 7인 가구 기준에 더하여 산정</q>(9인 이상 같은 방식).</div>
+
+<script>
+var D={
+ mid26:[2564238,4199292,5359036,6494738,7556719,8555952,9515150],
+ mid27:[2736042,4480645,5718091,6929885,8063019,9129201,10152665],
+ liv26:[820556,1343773,1714892,2078316,2418150,2737905,3044848],
+ liv27:[875533,1433806,1829789,2217563,2580166,2921344,3248853],
+ hou26:[1230834,2015660,2572337,3117474,3627225,4106857,4567272],
+ hou27:[1313300,2150710,2744684,3326345,3870249,4382016,4873279]};
+var R=[['기준 중위소득','mid'],['생계급여 선정기준 · 최저보장수준','liv'],['주거급여 선정기준','hou']];
+function calc(){var i=Number(document.getElementById('n').value)-1,h='';
+R.forEach(function(r){var a=D[r[1]+'26'][i],b=D[r[1]+'27'][i];h+='<h3 style="margin:8px 0 2px">'+r[0]+'</h3>'+line('2027년','<span style="color:#0b6e6e">'+won(b)+'</span>')+line('2026년',won(a))+line('차이(빼기)',sign(b-a));});
+document.getElementById('o').innerHTML=h;}
+document.getElementById('n').addEventListener('input',calc);calc();
+var t='<tr><th>가구원</th><th>중위 2026</th><th>중위 2027</th><th>생계 2026</th><th>생계 2027</th><th>주거 2026</th><th>주거 2027</th></tr>';
+for(var i=0;i<7;i++){t+='<tr><td>'+(i+1)+'인</td>'+['mid26','mid27','liv26','liv27','hou26','hou27'].map(function(k){return '<td>'+num(D[k][i])+'</td>'}).join('')+'</tr>';}
+document.getElementById('tb').innerHTML=t;
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 국가법령정보센터의 법령 · 고시 원문에서 옮겼고(원문 확인 2026-12-09), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a> · 영상 : <a href="https://www.youtube.com/channel/UCL3oiNB5OxQGvV2aPE33taA" rel="noopener">유튜브 「물건의 속사정」</a></p>
+</footer>
+</body>
+</html>
