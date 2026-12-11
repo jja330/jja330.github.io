@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연차 계산기 — 입사일로 연차 일수 계산 · 2027년 6월 10일부터 시간 단위 연차 (근로기준법 원문)</title>
+<meta name="description" content="입사일을 넣으면 근로기준법 제60조 원문대로 연차 유급휴가 일수(1년 미만 매월 1일 · 15일 · 2년마다 1일 · 25일 한도)를 계산합니다. 단시간근로자 시간 단위 계산과 2027. 6. 10. 시행 개정 내용 포함.">
+<meta property="og:title" content="연차 계산기 — 입사일로 연차 일수 계산 · 2027년 6월 10일부터 시간 단위 연차 (근로기준법 원문)">
+<meta property="og:description" content="입사일을 넣으면 근로기준법 제60조 원문대로 연차 유급휴가 일수(1년 미만 매월 1일 · 15일 · 2년마다 1일 · 25일 한도)를 계산합니다. 단시간근로자 시간 단위 계산과 2027. 6. 10. 시행 개정 내용 포함.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/annual-leave.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>연차 계산기</h1>
+<p class="lead">입사일을 넣으면 근로기준법 제60조에 적힌 그대로 연차 유급휴가 일수를 계산합니다. 2027년 6월 10일부터 바뀌는 점도 아래에 원문으로 옮겼습니다.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="s">입사일</label><input id="s" type="date" value="2025-03-02"></div>
+<div><label for="t">기준일</label><input id="t" type="date"></div>
+</div>
+<div class="row">
+<div><label for="w">내 1주 소정근로시간</label><input id="w" inputmode="decimal" value="40"></div>
+<div><label for="f">통상 근로자 1주 소정근로시간</label><input id="f" inputmode="decimal" value="40"></div>
+</div>
+<div class="out" id="o"></div>
+<p class="note">1년간 80% 이상 출근했다고 보고 계산합니다(제60조①). 80% 미만이면 1개월 개근 시 1일입니다(제60조②). 업무상 부상 · 질병으로 휴업한 기간, 임신 중 여성이 제74조①~③의 휴가로 휴업한 기간, 육아휴직 기간 등은 출근한 것으로 봅니다(제60조⑥).</p>
+</div>
+
+<h2>원문 규칙 한눈에</h2>
+<ul>
+<li><b>1년 미만</b> — 계속 근로 1년 미만이면 1개월 개근 시 1일(제60조②).</li>
+<li><b>1년 이상</b> — 1년간 80% 이상 출근하면 15일(제60조①).</li>
+<li><b>3년 이상</b> — 최초 1년을 넘는 계속 근로 연수 매 2년마다 1일 더, 모두 합쳐 25일 한도(제60조④).</li>
+<li><b>안 쓰면</b> — 1년간 쓰지 않으면 소멸. 다만 사용자의 귀책사유로 못 쓴 경우는 아님(제60조⑦).</li>
+<li><b>적용 범위</b> — 상시 5명 이상 사업장(제11조①). 4명 이하 사업장에 적용하는 규정 목록(시행령 별표 1)에 제60조는 없습니다. 4주 평균 1주 15시간 미만이면 적용하지 않습니다(제18조③).</li>
+</ul>
+
+<h2>계속 근로 연수별 연차 (80% 이상 출근)</h2>
+<div class="scroll"><table id="yt"></table></div>
+<p>식 : <span class="formula">15 + (계속 근로 연수 − 1) ÷ 2 의 몫</span>, 25일을 넘지 않음. 예 : 3년 → 15 + 1 = 16일 · 21년 → 15 + 10 = 25일.</p>
+
+<h2>단시간근로자는 시간 단위</h2>
+<p>단시간근로자의 연차는 <span class="formula">통상 근로자의 연차휴가일수 × (단시간근로자의 소정근로시간 ÷ 통상 근로자의 소정근로시간) × 8시간</span>으로 계산한 시간 단위이며, 1시간 미만은 1시간으로 봅니다(시행령 별표 2 제4호나목). 위 계산기에 내 1주 소정근로시간을 넣으면 함께 나옵니다.</p>
+
+<h2>2027년 6월 10일부터 바뀌는 것</h2>
+<div class="card">
+<p><span class="tag">신설 ⑤</span> 근로자가 연차를 <b>대통령령으로 정하는 시간단위 및 일수의 범위에서 나누어 청구하면</b> 사용자는 이를 주어야 합니다.</p>
+<p><span class="tag">신설 ⑨</span> 연차의 청구 또는 사용을 이유로 근로자를 해고하거나 그 밖의 불리한 처우를 해서는 안 됩니다.</p>
+<p>15일 · 1개월 개근 1일 · 2년마다 1일 · 25일 한도(①②④)는 바뀌지 않습니다. 몇 시간 단위로 나눌 수 있는지는 대통령령으로 정하는 사항이라 이 쪽에는 적지 않았습니다.</p>
+</div>
+
+<div class="src"><b>근거</b><br>
+「근로기준법」 [시행 2026. 12. 10.] 법률 제21784호 제11조① · 제18조③ · 제60조(지금 판 · [시행일 2027. 6. 10.] 개정판)
+<a href="https://www.law.go.kr/법령/근로기준법/제60조" rel="noopener">원문</a><br>
+「근로기준법 시행령」 [시행 2026. 12. 8.] 대통령령 제36906호 제7조 · 별표 1 · 별표 2 제4호
+<a href="https://www.law.go.kr/법령/근로기준법시행령/제7조" rel="noopener">원문</a></div>
+
+<script>
+function leave(n){return Math.min(25,15+Math.floor((n-1)/2))}
+function pd(v){var p=String(v).split('-');return p.length===3?new Date(+p[0],+p[1]-1,+p[2]):null}
+function fmt(d){return d.getFullYear()+'. '+(d.getMonth()+1)+'. '+d.getDate()+'.'}
+function addY(d,n){return new Date(d.getFullYear()+n,d.getMonth(),d.getDate())}
+function addM(d,n){return new Date(d.getFullYear(),d.getMonth()+n,d.getDate())}
+(function(){var t=new Date(),m=('0'+(t.getMonth()+1)).slice(-2),dd=('0'+t.getDate()).slice(-2);document.getElementById('t').value=t.getFullYear()+'-'+m+'-'+dd;
+var h='<tr><th>계속 근로</th><th>연차</th><th>계속 근로</th><th>연차</th></tr>';for(var i=1;i<=11;i++){var j=i+11;h+='<tr><td>'+i+'년</td><td>'+leave(i)+'일</td><td>'+(j<=21?j+'년':'')+'</td><td>'+(j<=21?leave(j)+'일':'')+'</td></tr>'}
+document.getElementById('yt').innerHTML=h})();
+function calc(){var s=pd(document.getElementById('s').value),t=pd(document.getElementById('t').value),w=val('w'),f=val('f')||40,o=document.getElementById('o');
+if(!s||!t||t<s){o.innerHTML='<div class="big">날짜를 확인하세요</div>';return}
+if(w<15){o.innerHTML='<div class="big">해당 없음</div>'+line('까닭','4주 평균 1주 15시간 미만 — 제60조를 적용하지 않음(제18조③)');return}
+var n=0;while(addY(s,n+1)<=t)n++;
+var h='',days;
+if(n<1){var m=0;while(addM(s,m+1)<=t&&addM(s,m+1)<addY(s,1))m++;days=m;
+h='<div class="big">'+m+'일까지</div>'+line('계속 근로','1년 미만 · 다 채운 달 '+m+'개월')+line('규칙','1개월 개근 시 1일(제60조②) — 개근한 달만 셈')+line('입사 1년이 되는 날',fmt(addY(s,1))+' — 그 1년 80% 이상 출근 시 15일(제60조①)');}
+else{days=leave(n);var nx=leave(n+1);
+h='<div class="big">'+days+'일</div>'+line('계속 근로',n+'년 (마지막 기념일 '+fmt(addY(s,n))+')')+line('식','15 + ('+n+' − 1) ÷ 2 의 몫'+(15+Math.floor((n-1)/2)>25?' → 25일 한도':''))+line('다음 기념일 '+fmt(addY(s,n+1)),nx+'일');}
+if(w<f&&days>0){var hr=Math.ceil(days*(w/f)*8-1e-9);h+=line('단시간근로자 시간 단위',days+' × ('+num(w)+' ÷ '+num(f)+') × 8 = '+num(Math.round(days*(w/f)*8*100)/100)+' → '+hr+'시간')}
+o.innerHTML=h;}
+['s','t','w','f'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 국가법령정보센터의 법령 · 고시 원문에서 옮겼고(원문 확인 2026-12-09), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a></p>
+</footer>
+</body>
+</html>
