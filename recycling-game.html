@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>분리배출 게임 — 60초 안에 몇 개 맞힐까? (분리수거 지침 2027년 판 원문)</title>
+<meta name="description" content="우유팩은 어디? 깨진 유리는? 보조배터리는? 물건이 나오면 12개 수거함 중 하나를 누르세요. 틀리면 「재활용가능자원의 분리수거 등에 관한 지침」 별표 1 원문 줄을 보여 줍니다. 초등 환경교육 · 분리수거 연습용.">
+<meta property="og:title" content="분리배출 게임 — 60초 안에 몇 개 맞힐까? (분리수거 지침 2027년 판 원문)">
+<meta property="og:description" content="우유팩은 어디? 깨진 유리는? 보조배터리는? 물건이 나오면 12개 수거함 중 하나를 누르세요. 틀리면 「재활용가능자원의 분리수거 등에 관한 지침」 별표 1 원문 줄을 보여 줍니다. 초등 환경교육 · 분리수거 연습용.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/recycling-game.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<style>
+.gm{user-select:none}
+.gm .hud{display:flex;justify-content:space-between;font-weight:800;font-size:18px;color:#16353a}
+.gm .it{font-size:26px;font-weight:800;text-align:center;margin:14px 0 6px;min-height:36px}
+.gm .fb{min-height:44px;font-size:14px;line-height:1.5;text-align:center;margin-bottom:8px}
+.gm .fb.ok{color:#1f6b45}.gm .fb.no{color:#a5281b}
+.gm .bins{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gm .bins button{min-height:58px;font-size:15px;font-weight:700;border:1px solid #c9c6bd;border-radius:10px;background:#fff;cursor:pointer;color:inherit;padding:6px 4px;line-height:1.25}
+.gm .bins button:disabled{opacity:.55;cursor:default}
+.gm .bins button.ok{background:#e3f3ec;border-color:#2e8b57;opacity:1}
+.gm .bins button.no{background:#fbe9e7;border-color:#c0392b;opacity:1}
+.gm .big2{display:block;width:100%;margin-top:12px;padding:13px;font-size:18px;font-weight:800;border:0;border-radius:10px;background:#16353a;color:#fff;cursor:pointer}
+.gm .end{margin-top:8px}
+@media (max-width:420px){.gm .bins button{font-size:13px;min-height:54px}.gm .it{font-size:22px}}
+</style>
+<h1>분리배출 게임 — 60초 안에 몇 개 맞힐까?</h1>
+<p class="lead">물건 이름이 나오면 아래 수거함 12개 중 하나를 누르세요. 정답은 모두 「재활용가능자원의 분리수거 등에 관한 지침」 별표 1(2027. 1. 1. 시행 · 기후에너지환경부훈령 제63호)에 적힌 그대로입니다. 틀리면 시간이 멈추고 원문 줄을 보여 줍니다.</p>
+
+<div class="card gm" id="gm">
+<div class="hud"><span>남은 시간 <span id="tm">60</span>초</span><span>맞힘 <span id="sc">0</span></span></div>
+<div class="it" id="it">준비되면 시작</div>
+<div class="fb" id="fb"></div>
+<div class="bins" id="bins"></div>
+<button class="big2" id="go">시작</button>
+<div class="end" id="end"></div>
+</div>
+
+<p class="note">기준은 지침의 기본값입니다. 시장 · 군수 · 구청장은 지역 사정에 따라 배출품목 · 요령을 조정할 수 있고(제4조②), 단독주택 지역 등은 통합 배출방식일 수 있습니다. 우리 동네 안내도 함께 확인하세요.
+'또는'으로 적힌 물건은 어느 칸을 눌러도 맞습니다. 물건 이름으로 찾으려면 <a href="recycling-search.html">분리배출 검색</a>, 차분히 풀려면 <a href="recycling-quiz.html">분리배출 퀴즈</a>.</p>
+
+<h2>정답표 — 게임에 나오는 물건 29개</h2>
+<div class="scroll"><table>
+<tr><th>물건</th><th>수거함</th><th>원문 줄</th></tr>
+<tr><td>택배 골판지 상자</td><td><b>종이류</b></td><td style="text-align:left;font-size:14px">골판지상자 등 - 비닐코팅 부분, 상자에 붙어있는 테이프ㆍ철핀, 알루미늄박 등을 제거하고 접어서 배출 <span style="color:#666">(별표 1 가. 골판지류)</span></td></tr>
+<tr><td>종이컵</td><td><b>종이류</b></td><td style="text-align:left;font-size:14px">종이컵 - 내용물을 비우고 물로 헹군 후 압착하여 봉투에 넣거나 한데 묶어서 배출 ※ 비해당품목 : 양면이 코팅된 종이컵 <span style="color:#666">(별표 1 나. 골판지 외 종이류)</span></td></tr>
+<tr><td>신문지</td><td><b>종이류</b></td><td style="text-align:left;font-size:14px">통합배출 지역에서도 따로 내는 것 : 종이류(책, 신문지, 상자 등) <span style="color:#666">(별표 1 2. 통합배출)</span></td></tr>
+<tr><td>우유팩</td><td><b>종이팩 전용수거함</b></td><td style="text-align:left;font-size:14px">다른 종이류와 혼합되지 않게 종이팩 전용수거함에 배출 ※ 해당품목 예시 : 우유팩, 두유팩, 소주팩, 주스팩 등 <span style="color:#666">(별표 1 다. 종이팩)</span></td></tr>
+<tr><td>주스팩</td><td><b>종이팩 전용수거함</b></td><td style="text-align:left;font-size:14px">내용물을 비우고 물로 헹군 후, 펼치거나 납작하게 눌러서 배출 - 빨대, 비닐 등 종이팩과 다른 재질은 제거한 후 배출 - 종이팩 전용수거함에 배출 <span style="color:#666">(별표 1 다. 종이팩)</span></td></tr>
+<tr><td>음료수 유리병</td><td><b>유리병</b></td><td style="text-align:left;font-size:14px">음료수병, 기타 병류 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 유리병이 깨지지 않도록 주의하여 배출 <span style="color:#666">(별표 1 라. 유리병)</span></td></tr>
+<tr><td>깨진 유리제품</td><td><b>종량제봉투</b></td><td style="text-align:left;font-size:14px">비해당품목 : 깨진 유리제품(신문지 등에 싸서 종량제봉투에 배출) <span style="color:#666">(별표 1 라. 유리병)</span></td></tr>
+<tr><td>도자기 그릇</td><td><b>특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">사기ㆍ도자기류(화분, 그릇 등) 등은 특수규격마대 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 라. 유리병 비해당)</span></td></tr>
+<tr><td>내열 유리제품</td><td><b>특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">내열 유리제품, 크리스탈 유리제품, 판유리 … 등은 특수규격마대 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 라. 유리병 비해당)</span></td></tr>
+<tr><td>맥주캔</td><td><b>캔(금속캔)</b></td><td style="text-align:left;font-size:14px">음료ㆍ주류캔, 식료품캔 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 ※ 해당품목 예시 : 음료수캔, 맥주캔, 통조림캔 등 <span style="color:#666">(별표 1 마. 금속캔)</span></td></tr>
+<tr><td>통조림캔</td><td><b>캔(금속캔)</b></td><td style="text-align:left;font-size:14px">플라스틱 뚜껑 등 금속캔과 다른 재질은 제거한 후 배출 ※ 해당품목 예시 : 음료수캔, 맥주캔, 통조림캔 등 <span style="color:#666">(별표 1 마. 금속캔)</span></td></tr>
+<tr><td>부탄가스</td><td><b>캔(금속캔)</b></td><td style="text-align:left;font-size:14px">기타캔류(부탄가스, 살충제용기 등) - 가스용기는 통풍이 잘되는 장소에서 노즐을 눌러 내용물을 제거한 후 배출 <span style="color:#666">(별표 1 마. 금속캔)</span></td></tr>
+<tr><td>살충제 용기</td><td><b>캔(금속캔)</b></td><td style="text-align:left;font-size:14px">기타캔류(부탄가스, 살충제용기 등) - 내용물은 제거한 후 배출 <span style="color:#666">(별표 1 마. 금속캔)</span></td></tr>
+<tr><td>알루미늄 호일</td><td><b>종량제봉투</b></td><td style="text-align:left;font-size:14px">※ 알루미늄 호일은 종량제봉투 등으로 배출 <span style="color:#666">(별표 1 마. 금속캔)</span></td></tr>
+<tr><td>투명 생수병</td><td><b>무색 PET병</b></td><td style="text-align:left;font-size:14px">무색 투명한 먹는샘물, 음료 PET병 - 내용물을 깨끗이 비우고 부착상표(라벨)등을 제거한 후 가능한 압착하여 뚜껑을 닫아 배출 <span style="color:#666">(별표 1 바. 무색 PET병)</span></td></tr>
+<tr><td>플라스틱 세정용기</td><td><b>플라스틱 용기 · 트레이</b></td><td style="text-align:left;font-size:14px">부착상표, 부속품 등 본체와 다른 재질은 제거한 후 배출 - 펌핑용기의 경우 내부 철제 스프링이 부착된 펌프는 제거하여 배출 ※ 해당품목 예시 : 음료용기, 식품용기, 세정용기 등 <span style="color:#666">(별표 1 사. 합성수지 용기ㆍ트레이류)</span></td></tr>
+<tr><td>플라스틱 블록 완구</td><td><b>플라스틱 용기 · 트레이</b></td><td style="text-align:left;font-size:14px">완구류(전지나 전기를 사용하여 충전ㆍ작동하는 전기ㆍ전자완구 제외) - 합성수지 용기ㆍ트레이류와 함께 배출 <span style="color:#666">(별표 1 사. 완구류)</span></td></tr>
+<tr><td>봉제인형</td><td><b>종량제봉투 또는 특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">비해당 품목 : 파티완구(가장복, 가발 등), 봉제인형 … 은 종량제봉투 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 사. 완구류 비해당)</span></td></tr>
+<tr><td>칫솔</td><td><b>종량제봉투 또는 특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">(용기류) 비해당 품목 : … 옷걸이, 칫솔, 파일철, 낚싯대 … 등은 종량제봉투 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 사. 용기류 비해당)</span></td></tr>
+<tr><td>CDㆍDVD</td><td><b>종량제봉투 또는 특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">(용기류) 비해당 품목 : … 유모차ㆍ보행기, CDㆍDVD, 여행용 트렁크, 골프가방 등은 종량제봉투 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 사. 용기류 비해당)</span></td></tr>
+<tr><td>1회용 비닐봉투</td><td><b>비닐류</b></td><td style="text-align:left;font-size:14px">비닐포장재, 1회용비닐봉투 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 흩날리지 않도록 투명 또는 반투명 봉투에 담아 배출 <span style="color:#666">(별표 1 아. 합성수지비닐류)</span></td></tr>
+<tr><td>고무장갑</td><td><b>종량제봉투 또는 특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">비해당 품목 : 깨끗하게 이물질 제거가 되지 않은 랩필름, 식탁보, 고무장갑, 장판, 돗자리, 섬유류 등 … 은 종량제봉투 또는 대형폐기물 등으로 배출 <span style="color:#666">(별표 1 아. 비닐류 비해당)</span></td></tr>
+<tr><td>스티로폼 완충재</td><td><b>스티로폼(발포 합성수지)</b></td><td style="text-align:left;font-size:14px">스티로폼 완충재 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 부착상표 등 스티로폼과 다른 재질은 제거한 후 배출 <span style="color:#666">(별표 1 자. 발포 합성수지)</span></td></tr>
+<tr><td>PSP 도시락 용기</td><td><b>스티로폼(발포 합성수지)</b></td><td style="text-align:left;font-size:14px">PSP(폴리스티렌페이퍼) 재질의 용기ㆍ트레이류(도시락 용기, 받침접시, 과일난좌 등) — 2027년 판부터 발포 합성수지 쪽(2026년 판은 합성수지 용기ㆍ트레이류) <span style="color:#666">(별표 1 자. 발포 합성수지)</span></td></tr>
+<tr><td>건전지</td><td><b>전지수거함</b></td><td style="text-align:left;font-size:14px">전지수거함에 배출하거나 전자제품 대리점 및 시계점 등 역회수 경로를 통하여 배출 <span style="color:#666">(별표 1 카. 전지류)</span></td></tr>
+<tr><td>보조배터리</td><td><b>전지수거함</b></td><td style="text-align:left;font-size:14px">전지를 분리할 수 없는 전기ㆍ전자제품(보조배터리, 휴대용선풍기 등)은 … 반드시 전기ㆍ전자제품 전용수거함 또는 전지수거함으로 배출 <span style="color:#666">(별표 1 타. 비고 3)</span></td></tr>
+<tr><td>형광등</td><td><b>형광등수거함</b></td><td style="text-align:left;font-size:14px">형광등과 LED는 깨지지 않게 하여 형광등수거함에 배출 <span style="color:#666">(별표 1 파. 조명제품)</span></td></tr>
+<tr><td>LED 조명</td><td><b>형광등수거함</b></td><td style="text-align:left;font-size:14px">형광등과 LED는 깨지지 않게 하여 형광등수거함에 배출 <span style="color:#666">(별표 1 파. 조명제품)</span></td></tr>
+<tr><td>깨진 형광등</td><td><b>종량제봉투 또는 특수규격마대 · 대형폐기물</b></td><td style="text-align:left;font-size:14px">깨진 경우에는 신문지와 테이프를 이용하여 감싼 후 종량제봉투 또는 특수규격마대 등으로 배출 <span style="color:#666">(별표 1 파. 조명제품)</span></td></tr>
+</table></div>
+
+<h2>헷갈리기 쉬운 것</h2>
+<p>깨진 유리제품은 '유리병' 칸이 아니라 신문지 등에 싸서 종량제봉투로, 도자기 그릇 · 내열 유리제품은 특수규격마대 또는 대형폐기물로 냅니다. 알루미늄 호일은 캔이 아니라 종량제봉투 등으로 냅니다.
+우유팩 · 주스팩은 종이류와 섞지 않고 종이팩 전용수거함으로, 보조배터리처럼 전지를 뺄 수 없는 제품은 전기 · 전자제품 전용수거함 또는 전지수거함으로 냅니다(별표 1 비고 3).
+PSP 도시락 용기 · 받침접시 · 과일난좌는 2027년 판부터 플라스틱(합성수지 용기 · 트레이류)이 아니라 발포 합성수지(스티로폼) 쪽입니다 — 자세한 차이는 <a href="recycling-2027.html">2027 분리배출 바뀌는 것</a>.</p>
+
+<div class="src"><b>근거</b><br>
+「재활용가능자원의 분리수거 등에 관한 지침」 [시행 2027. 1. 1.] 기후에너지환경부훈령 제63호(2026. 11. 17.) 제3조① · 제4조② · 별표 1 제1호 · 제2호
+<a href="https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000288150" rel="noopener">원문</a><br>
+게임 그림 · 글은 이 사이트가 만든 것이며, 정답 줄은 위 지침 별표 1 의 문장을 옮긴 것입니다.</div>
+
+<script>
+var I=[["택배 골판지 상자", "p", "골판지상자 등 - 비닐코팅 부분, 상자에 붙어있는 테이프ㆍ철핀, 알루미늄박 등을 제거하고 접어서 배출", "가. 골판지류"], ["종이컵", "p", "종이컵 - 내용물을 비우고 물로 헹군 후 압착하여 봉투에 넣거나 한데 묶어서 배출 ※ 비해당품목 : 양면이 코팅된 종이컵", "나. 골판지 외 종이류"], ["신문지", "p", "통합배출 지역에서도 따로 내는 것 : 종이류(책, 신문지, 상자 등)", "2. 통합배출"], ["우유팩", "k", "다른 종이류와 혼합되지 않게 종이팩 전용수거함에 배출 ※ 해당품목 예시 : 우유팩, 두유팩, 소주팩, 주스팩 등", "다. 종이팩"], ["주스팩", "k", "내용물을 비우고 물로 헹군 후, 펼치거나 납작하게 눌러서 배출 - 빨대, 비닐 등 종이팩과 다른 재질은 제거한 후 배출 - 종이팩 전용수거함에 배출", "다. 종이팩"], ["음료수 유리병", "g", "음료수병, 기타 병류 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 유리병이 깨지지 않도록 주의하여 배출", "라. 유리병"], ["깨진 유리제품", "j", "비해당품목 : 깨진 유리제품(신문지 등에 싸서 종량제봉투에 배출)", "라. 유리병"], ["도자기 그릇", "m", "사기ㆍ도자기류(화분, 그릇 등) 등은 특수규격마대 또는 대형폐기물 등으로 배출", "라. 유리병 비해당"], ["내열 유리제품", "m", "내열 유리제품, 크리스탈 유리제품, 판유리 … 등은 특수규격마대 또는 대형폐기물 등으로 배출", "라. 유리병 비해당"], ["맥주캔", "c", "음료ㆍ주류캔, 식료품캔 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 ※ 해당품목 예시 : 음료수캔, 맥주캔, 통조림캔 등", "마. 금속캔"], ["통조림캔", "c", "플라스틱 뚜껑 등 금속캔과 다른 재질은 제거한 후 배출 ※ 해당품목 예시 : 음료수캔, 맥주캔, 통조림캔 등", "마. 금속캔"], ["부탄가스", "c", "기타캔류(부탄가스, 살충제용기 등) - 가스용기는 통풍이 잘되는 장소에서 노즐을 눌러 내용물을 제거한 후 배출", "마. 금속캔"], ["살충제 용기", "c", "기타캔류(부탄가스, 살충제용기 등) - 내용물은 제거한 후 배출", "마. 금속캔"], ["알루미늄 호일", "j", "※ 알루미늄 호일은 종량제봉투 등으로 배출", "마. 금속캔"], ["투명 생수병", "t", "무색 투명한 먹는샘물, 음료 PET병 - 내용물을 깨끗이 비우고 부착상표(라벨)등을 제거한 후 가능한 압착하여 뚜껑을 닫아 배출", "바. 무색 PET병"], ["플라스틱 세정용기", "s", "부착상표, 부속품 등 본체와 다른 재질은 제거한 후 배출 - 펌핑용기의 경우 내부 철제 스프링이 부착된 펌프는 제거하여 배출 ※ 해당품목 예시 : 음료용기, 식품용기, 세정용기 등", "사. 합성수지 용기ㆍ트레이류"], ["플라스틱 블록 완구", "s", "완구류(전지나 전기를 사용하여 충전ㆍ작동하는 전기ㆍ전자완구 제외) - 합성수지 용기ㆍ트레이류와 함께 배출", "사. 완구류"], ["봉제인형", "jm", "비해당 품목 : 파티완구(가장복, 가발 등), 봉제인형 … 은 종량제봉투 또는 대형폐기물 등으로 배출", "사. 완구류 비해당"], ["칫솔", "jm", "(용기류) 비해당 품목 : … 옷걸이, 칫솔, 파일철, 낚싯대 … 등은 종량제봉투 또는 대형폐기물 등으로 배출", "사. 용기류 비해당"], ["CDㆍDVD", "jm", "(용기류) 비해당 품목 : … 유모차ㆍ보행기, CDㆍDVD, 여행용 트렁크, 골프가방 등은 종량제봉투 또는 대형폐기물 등으로 배출", "사. 용기류 비해당"], ["1회용 비닐봉투", "v", "비닐포장재, 1회용비닐봉투 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 흩날리지 않도록 투명 또는 반투명 봉투에 담아 배출", "아. 합성수지비닐류"], ["고무장갑", "jm", "비해당 품목 : 깨끗하게 이물질 제거가 되지 않은 랩필름, 식탁보, 고무장갑, 장판, 돗자리, 섬유류 등 … 은 종량제봉투 또는 대형폐기물 등으로 배출", "아. 비닐류 비해당"], ["스티로폼 완충재", "f", "스티로폼 완충재 - 내용물을 비우고 물로 헹구는 등 이물질을 제거하여 배출 - 부착상표 등 스티로폼과 다른 재질은 제거한 후 배출", "자. 발포 합성수지"], ["PSP 도시락 용기", "f", "PSP(폴리스티렌페이퍼) 재질의 용기ㆍ트레이류(도시락 용기, 받침접시, 과일난좌 등) — 2027년 판부터 발포 합성수지 쪽(2026년 판은 합성수지 용기ㆍ트레이류)", "자. 발포 합성수지"], ["건전지", "b", "전지수거함에 배출하거나 전자제품 대리점 및 시계점 등 역회수 경로를 통하여 배출", "카. 전지류"], ["보조배터리", "b", "전지를 분리할 수 없는 전기ㆍ전자제품(보조배터리, 휴대용선풍기 등)은 … 반드시 전기ㆍ전자제품 전용수거함 또는 전지수거함으로 배출", "타. 비고 3"], ["형광등", "l", "형광등과 LED는 깨지지 않게 하여 형광등수거함에 배출", "파. 조명제품"], ["LED 조명", "l", "형광등과 LED는 깨지지 않게 하여 형광등수거함에 배출", "파. 조명제품"], ["깨진 형광등", "jm", "깨진 경우에는 신문지와 테이프를 이용하여 감싼 후 종량제봉투 또는 특수규격마대 등으로 배출", "파. 조명제품"]],B=[["p", "종이류"], ["k", "종이팩 전용수거함"], ["g", "유리병"], ["c", "캔(금속캔)"], ["t", "무색 PET병"], ["s", "플라스틱 용기 · 트레이"], ["v", "비닐류"], ["f", "스티로폼(발포 합성수지)"], ["b", "전지수거함"], ["l", "형광등수거함"], ["j", "종량제봉투"], ["m", "특수규격마대 · 대형폐기물"]],T=60,left,score,tries,miss,cur,order,pos,timer=null,lock=false;
+var bx=document.getElementById('bins'),it=document.getElementById('it'),fb=document.getElementById('fb'),go=document.getElementById('go'),tm=document.getElementById('tm'),sc=document.getElementById('sc'),en=document.getElementById('end');
+function bn(k){for(var i=0;i<B.length;i++)if(B[i][0]===k)return B[i][1]}
+B.forEach(function(b){var e=document.createElement('button');e.textContent=b[1];e.setAttribute('data-k',b[0]);e.disabled=true;e.onclick=function(){pick(b[0],e)};bx.appendChild(e)});
+function btns(){return bx.querySelectorAll('button')}
+function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function ena(on){btns().forEach(function(e){e.disabled=!on;e.className=''})}
+function next(){if(pos>=order.length){order=shuf(order.slice());pos=0}cur=I[order[pos++]];it.textContent=cur[0];ena(true);lock=false}
+function tick(){left--;tm.textContent=left;if(left<=0)stop()}
+function run(){if(!timer)timer=setInterval(tick,1000)}
+function hold(){clearInterval(timer);timer=null}
+function start(){left=T;score=0;tries=0;miss=[];order=shuf(I.map(function(_,i){return i}));pos=0;tm.textContent=T;sc.textContent=0;fb.textContent='';fb.className='fb';en.innerHTML='';go.style.display='none';next();run()}
+function pick(k,e){if(lock)return;lock=true;tries++;
+ if(cur[1].indexOf(k)>=0){score++;sc.textContent=score;e.className='ok';fb.className='fb ok';fb.textContent='맞음 — '+cur[3];setTimeout(function(){if(left>0)next()},450)}
+ else{hold();e.className='no';btns().forEach(function(b){if(cur[1].indexOf(b.getAttribute('data-k'))>=0)b.className='ok';b.disabled=true});
+  miss.push(cur);fb.className='fb no';fb.innerHTML='정답 : <b>'+cur[1].split('').map(bn).join(' 또는 ')+'</b><br>'+cur[2]+' <span style="color:#666">(별표 1 '+cur[3]+')</span>';
+  go.textContent='계속';go.style.display='block';go.onclick=function(){go.style.display='none';fb.textContent='';next();run()}}}
+function stop(){hold();ena(false);lock=true;it.textContent='끝 — '+score+'개 맞힘';fb.className='fb';fb.textContent=tries+'번 눌러 '+score+'개 맞힘';
+ var h='';if(miss.length){h+='<p style="font-weight:800;margin:10px 0 4px">틀린 것 '+miss.length+'개</p>';miss.forEach(function(m){h+='<p style="font-size:14px;margin:4px 0"><b>'+m[0]+'</b> → '+m[1].split('').map(bn).join(' 또는 ')+' · '+m[2]+'</p>'})}
+ h+='<button class="big2" id="cp" style="background:#fff;color:#16353a;border:1px solid #16353a">결과 복사</button>';en.innerHTML=h;
+ document.getElementById('cp').onclick=function(){var t='분리배출 게임 60초 '+score+'개 맞힘 — '+location.origin+location.pathname;if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){document.getElementById('cp').textContent='복사됨'})};
+ go.textContent='다시 하기';go.style.display='block';go.onclick=start}
+go.onclick=start;
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 법령 · 고시 · 정부 발표 원문에서 옮겼고(원문 확인 2026-12-11 · 쪽마다 아래 「근거」에 출처), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a></p>
+</footer>
+</body>
+</html>
