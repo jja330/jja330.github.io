@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴직금 계산기 — 고용노동부 계산식 그대로 (평균임금 · 상여금 · 연차수당 · 1년 미만 · 주 15시간)</title>
+<meta name="description" content="입사일 · 퇴직일 · 퇴직 전 3개월 임금을 넣으면 고용노동부 퇴직금 계산식(1일 평균임금 × 30일 × 재직일수 ÷ 365)대로 계산합니다. 상여금 · 연차수당 3/12 가산, 통상임금 비교, 근로자퇴직급여 보장법 제4조 · 제8조 · 제9조 원문 포함.">
+<meta property="og:title" content="퇴직금 계산기 — 고용노동부 계산식 그대로 (평균임금 · 상여금 · 연차수당 · 1년 미만 · 주 15시간)">
+<meta property="og:description" content="입사일 · 퇴직일 · 퇴직 전 3개월 임금을 넣으면 고용노동부 퇴직금 계산식(1일 평균임금 × 30일 × 재직일수 ÷ 365)대로 계산합니다. 상여금 · 연차수당 3/12 가산, 통상임금 비교, 근로자퇴직급여 보장법 제4조 · 제8조 · 제9조 원문 포함.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/severance-pay.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>퇴직금 계산기</h1>
+<p class="lead">고용노동부 퇴직금 계산식 <b>1일 평균임금 × 30일 × (재직일수 ÷ 365)</b> 그대로 계산합니다. 처음 넣어 둔 값은 고용노동부 화면의 계산 예제와 같습니다.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="s">입사일</label><input id="s" type="date" value="2014-10-02"></div>
+<div><label for="e">퇴직일 (마지막 근무일 다음 날)</label><input id="e" type="date" value="2017-09-16"></div>
+</div>
+<div class="row">
+<div><label for="a">퇴직 전 3개월 임금 총액 (세전 · 기본급 + 기타수당)</label><input id="a" inputmode="numeric" value="7,080,000"></div>
+<div><label for="n">그 3개월 총일수</label><input id="n" inputmode="numeric" value="92"></div>
+</div>
+<div class="row">
+<div><label for="b">연간 상여금 총액</label><input id="b" inputmode="numeric" value="4,000,000"></div>
+<div><label for="c">연차수당</label><input id="c" inputmode="numeric" value="300,000"></div>
+</div>
+<div class="row">
+<div><label for="u">1일 통상임금 (모르면 비워 두기)</label><input id="u" inputmode="numeric" value=""></div>
+<div><label for="w">4주 평균 1주 소정근로시간</label><input id="w" inputmode="decimal" value="40"></div>
+</div>
+<p class="note" style="margin-top:0">월급이 매달 같으면 3개월 임금 총액 = 월급 × 3 입니다(고용노동부 예제 : 월 2,360,000원 → 7,080,000원). 총일수는 퇴직일로 저절로 채워지며 고칠 수 있습니다.
+연차수당은 고용노동부 예제처럼 '퇴직 전전년도에 발생한 휴가 중 퇴직 전년도에 쓰지 않은 일수분'을 넣습니다.</p>
+<div class="out" id="o"></div>
+</div>
+
+<h2>계산 순서 (고용노동부 퇴직금 계산)</h2>
+<ol>
+<li><b>재직일수</b> — 입사일부터 퇴직일까지의 날수. 퇴직일은 마지막으로 근무한 날의 1일 후 날짜입니다.</li>
+<li><b>A. 3개월간 임금총액</b> — 퇴직일 이전 3개월 동안 받은 기본급 + 기타수당(세전).</li>
+<li><b>B. 상여금 가산액</b> = 연간 상여금 총액 × (3개월 / 12개월)</li>
+<li><b>C. 연차수당 가산액</b> = 연차수당 × (3개월 / 12개월)</li>
+<li><b>1일 평균임금</b> = (A + B + C) ÷ 퇴직일 이전 3개월간의 총일수. 1일 통상임금이 더 크면 통상임금을 기준으로 합니다(근로기준법 제2조②).</li>
+<li><b>퇴직금</b> = 1일 평균임금 × 30(일) × (재직일수 ÷ 365)</li>
+</ol>
+<p>고용노동부 예제 : 2014. 10. 2. 입사 · 2017. 9. 16. 퇴직(재직 1,080일) · A 7,080,000원 + B 1,000,000원 + C 75,000원 = 8,155,000원 ÷ 92일 = 1일 평균임금 88,641원 31전(고용노동부 화면 표시 · 이 계산기는 전 아래를 버려 30전으로 보이고, 퇴직금은 나눈 값 그대로 곱합니다). 회사 내규 등에 따라 실제 지급액과 차이가 있을 수 있습니다.</p>
+
+<h2>누가 받나</h2>
+<p>근로자퇴직급여 보장법 제4조①은 사용자가 퇴직급여제도를 설정해야 한다고 하면서, <q>계속근로기간이 1년 미만인 근로자, 4주간을 평균하여 1주간의 소정근로시간이 15시간 미만인 근로자</q>는 예외로 둡니다.
+제3조는 이 법을 <q>근로자를 사용하는 모든 사업 또는 사업장</q>에 적용하되, 동거하는 친족만을 사용하는 사업 및 가구 내 고용활동에는 적용하지 않는다고 정합니다.
+제8조①은 퇴직금을 <q>계속근로기간 1년에 대하여 30일분 이상의 평균임금</q>으로 정합니다 — 30일분은 아래쪽 한도이고, 회사가 더 주도록 정할 수 있습니다.</p>
+
+<h2>언제 받나</h2>
+<ul>
+<li><b>14일 이내</b> — 사용자는 근로자가 퇴직한 경우 지급사유가 발생한 날부터 14일 이내에 지급(특별한 사정이 있으면 당사자 합의로 연장 가능 · 제9조①).</li>
+<li><b>개인형퇴직연금(IRP) 계정으로</b> — 근로자가 지정한 개인형퇴직연금제도의 계정 등으로 옮기는 방법으로 지급. 55세 이후 퇴직 등 대통령령으로 정하는 사유는 예외(제9조②). 지정하지 않으면 근로자 이름의 개인형퇴직연금제도 계정으로 옮김(제9조③).</li>
+<li><b>3년</b> — 퇴직금을 받을 권리는 3년간 행사하지 않으면 시효로 소멸(제10조).</li>
+<li><b>중간정산</b> — 주택구입 등 대통령령으로 정하는 사유로 근로자가 요구하면 미리 정산 가능, 그 뒤 계속근로기간은 정산시점부터 새로 계산(제8조②).</li>
+</ul>
+<p class="note">이 계산기는 퇴직금제도(제8조)의 식만 씁니다. 확정급여형 · 확정기여형 퇴직연금 금액과 퇴직소득세는 계산하지 않습니다 — 퇴직소득세는 국세청 홈택스의 귀속년도별 퇴직소득 세액 계산 프로그램으로 계산할 수 있다고 고용노동부 화면이 안내합니다.
+연차가 며칠인지는 <a href="annual-leave.html">연차 계산기</a>에서 볼 수 있습니다.</p>
+
+<div class="src"><b>근거</b><br>
+고용노동부 퇴직금 계산(계산식 · 예제 · 퇴직일 기재 방법)
+<a href="https://www.moel.go.kr/retirementpayCal.do" rel="noopener">원문</a><br>
+「근로자퇴직급여 보장법」 [시행 2026. 9. 18.] 법률 제21475호 제2조 · 제3조 · 제4조① · 제8조 · 제9조 · 제10조
+<a href="https://www.law.go.kr/법령/근로자퇴직급여보장법/제8조" rel="noopener">원문</a><br>
+「근로기준법」 [시행 2026. 12. 10.] 법률 제21784호 제2조①6 · 제2조②
+<a href="https://www.law.go.kr/법령/근로기준법/제2조" rel="noopener">원문</a></div>
+
+<script>
+function pd(v){var p=String(v).split('-');return p.length===3?Date.UTC(+p[0],+p[1]-1,+p[2]):null}
+function ft(t){var d=new Date(t);return d.getUTCFullYear()+'. '+(d.getUTCMonth()+1)+'. '+d.getUTCDate()+'.'}
+function addM(t,k){var d=new Date(t),y=d.getUTCFullYear(),m=d.getUTCMonth()+k,dd=d.getUTCDate();var last=new Date(Date.UTC(y,m+1,0)).getUTCDate();return Date.UTC(y,m,Math.min(dd,last))}
+function fl(x){return Math.floor(x+1e-9).toLocaleString('ko-KR')+'원'}
+function jeon(x){var w=Math.floor(x+1e-9),j=Math.floor((x-w)*100+1e-6);return w.toLocaleString('ko-KR')+'원'+(j?' '+j+'전':'')}
+var DAY=86400000,nEdited=false;
+function fillN(){var e=pd(document.getElementById('e').value);if(!e||nEdited)return;var st=addM(e,-3);document.getElementById('n').value=Math.round((e-st)/DAY)}
+function calc(){var s=pd(document.getElementById('s').value),e=pd(document.getElementById('e').value),o=document.getElementById('o');
+if(!s||!e||e<=s){o.innerHTML='<div class="big">날짜를 확인하세요</div>';return}
+var days=Math.round((e-s)/DAY),w=val('w'),A=val('a'),N=val('n'),B=val('b')*3/12,C=val('c')*3/12,U=val('u');
+var st=addM(e,-3),one=Date.UTC(new Date(s).getUTCFullYear()+1,new Date(s).getUTCMonth(),new Date(s).getUTCDate());
+var per=line('재직일수',num(days)+'일 ('+ft(s)+' ~ '+ft(e)+')');
+if(e<one){o.innerHTML='<div class="big">해당 없음</div>'+per+line('까닭','계속근로기간 1년 미만 — 제4조① 단서 (1년이 되는 퇴직일 '+ft(one)+')');return}
+if(w&&w<15){o.innerHTML='<div class="big">해당 없음</div>'+per+line('까닭','4주 평균 1주 소정근로시간 15시간 미만 — 제4조① 단서');return}
+if(!N){o.innerHTML='<div class="big">3개월 총일수를 넣으세요</div>';return}
+var avg=(A+B+C)/N,base=avg,used='평균임금';if(U>avg){base=U;used='통상임금(평균임금보다 큼 · 근로기준법 제2조②)'}
+var pay=base*30*days/365;
+o.innerHTML='<div class="big">퇴직금 '+fl(pay)+'</div>'+per+
+line('3개월 기간','퇴직일 이전 3개월 '+ft(st)+' ~ '+ft(e-DAY)+' (총일수 '+num(N)+'일로 계산)')+
+line('A + B + C',num(A)+' + '+num(Math.round(B*100)/100)+' + '+num(Math.round(C*100)/100)+' = '+num(Math.round((A+B+C)*100)/100)+'원')+
+line('1일 평균임금',jeon(avg)+' = (A + B + C) ÷ '+num(N))+
+(U?line('1일 통상임금',jeon(U)):'')+
+line('식',used+' '+jeon(base)+' × 30 × ('+num(days)+' ÷ 365)')+
+line('표시','평균임금은 전 아래 · 퇴직금은 원 아래 버림(셈은 나눈 값 그대로) · 30일분은 아래쪽 한도(제8조①)');}
+document.getElementById('n').addEventListener('input',function(){nEdited=true;calc()});
+document.getElementById('e').addEventListener('input',function(){nEdited=false;fillN();calc()});
+['s','a','b','c','u','w'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});
+calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 법령 · 고시 · 정부 발표 원문에서 옮겼고(원문 확인 2026-12-11 · 쪽마다 아래 「근거」에 출처), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a></p>
+</footer>
+</body>
+</html>
