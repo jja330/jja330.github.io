@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>육아휴직 급여 계산기 2027 — 달마다 얼마 · 부모 함께 쓰면 · 한부모(시행령 원문)</title>
+<meta name="description" content="월 통상임금과 달 수를 넣으면 육아휴직 급여를 달마다 계산합니다. 1~3개월 250만원, 4~6개월 200만원, 7개월부터 160만원 상한, 부모가 함께 쓸 때 450만원까지, 한부모 300만원, 1~2주 짧은 육아휴직까지 법령 원문으로 정리했습니다.">
+<meta property="og:title" content="육아휴직 급여 계산기 2027 — 달마다 얼마 · 부모 함께 쓰면 · 한부모(시행령 원문)">
+<meta property="og:description" content="월 통상임금과 달 수를 넣으면 육아휴직 급여를 달마다 계산합니다. 1~3개월 250만원, 4~6개월 200만원, 7개월부터 160만원 상한, 부모가 함께 쓸 때 450만원까지, 한부모 300만원, 1~2주 짧은 육아휴직까지 법령 원문으로 정리했습니다.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/parental-leave.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>육아휴직 급여 계산기</h1>
+<p class="lead">육아휴직 급여는 달이 지날수록 상한이 내려갑니다. 처음 3개월은 통상임금 전부(월 <b>250만원</b>까지), 4~6개월째는 <b>200만원</b>까지, 7개월째부터는 통상임금의 80%를 <b>160만원</b>까지 받습니다. 아이가 태어난 뒤 18개월 안에 부모가 모두 쓰면 상한이 더 높습니다.</p>
+
+<div class="card calc">
+<label for="k">어떤 경우인가요</label>
+<select id="k"><option value="g">일반</option><option value="p">부모 모두 사용 (출생 뒤 18개월 안 · 같은 달 수)</option><option value="s">한부모</option></select>
+<div class="row">
+<div><label for="a">월 통상임금(세전)</label><input id="a" inputmode="numeric" value="3,000,000"></div>
+<div id="bx"><label for="b">배우자 월 통상임금(세전)</label><input id="b" inputmode="numeric" value="3,000,000"></div>
+</div>
+<label for="n">육아휴직 달 수 (부모 모두면 각각)</label>
+<select id="n"></select>
+<div class="out" id="o"></div>
+<div class="scroll"><table id="t"></table></div>
+<p class="note" id="w"></p>
+</div>
+
+<h2>달마다 다른 상한 (시행령 제95조 · 제95조의3)</h2>
+<div class="scroll"><table>
+<tr><th>몇 개월째</th><th>일반</th><th>부모 모두(18개월 안)</th><th>한부모</th></tr>
+<tr><td>1 · 2</td><td>250만원</td><td>250만원</td><td>300만원</td></tr>
+<tr><td>3</td><td>250만원</td><td>300만원</td><td>300만원</td></tr>
+<tr><td>4</td><td>200만원</td><td>350만원</td><td>200만원</td></tr>
+<tr><td>5</td><td>200만원</td><td>400만원</td><td>200만원</td></tr>
+<tr><td>6</td><td>200만원</td><td>450만원</td><td>200만원</td></tr>
+<tr><td>7부터</td><td>80% · 160만원</td><td>80% · 160만원</td><td>80% · 160만원</td></tr>
+</table></div>
+<p>6개월째까지는 통상임금의 100%, 7개월째부터는 80%가 기준입니다. 어느 달이든 70만원보다 적으면 70만원을 받습니다.
+나누어 쓰면 쓴 기간을 모두 더해서 몇 개월째인지 셉니다(제95조②).</p>
+<p>'부모 모두' 칸은 부모 각각에게 적용됩니다. 두 사람의 휴직 기간이 겹치지 않아도 됩니다. 시행령은 부모가 <b>각각 같은 달 수</b>를 쓴 경우로 상한을 적어 두었습니다.
+한 사람은 3개월, 다른 사람은 6개월처럼 달 수가 다르면 이 계산기로 답을 낼 수 없으니 고용센터에 확인하세요.</p>
+
+<h2>받을 수 있는 사람</h2>
+<ul>
+<li>육아휴직을 <b>30일 이상</b> 받았을 것. 아래의 짧은 육아휴직은 7일 이상이면 됩니다.</li>
+<li>휴직을 시작하기 전까지 고용보험 피보험 단위기간이 합쳐서 <b>180일 이상</b>일 것.</li>
+<li>자녀가 만 8세 이하 또는 초등학교 2학년 이하일 것(입양한 자녀 포함).</li>
+</ul>
+
+<h2>1년 6개월까지 쓸 수 있는 경우</h2>
+<p>육아휴직은 1년 이내가 기본입니다. 다음 중 하나면 6개월 안에서 더 쓸 수 있습니다(남녀고용평등법 제19조②).</p>
+<ul>
+<li>같은 자녀로 부모가 <b>각각 3개월 이상</b> 육아휴직을 쓴 경우</li>
+<li>한부모가족지원법의 모 또는 부</li>
+<li>고용노동부령으로 정하는 장애아동의 부모</li>
+</ul>
+<p>나누어 쓰는 것은 3회까지이고, 임신 중에 쓴 횟수와 짧은 육아휴직 횟수는 여기에 세지 않습니다(제19조의4①).</p>
+
+<h2>1주 · 2주만 쓰는 짧은 육아휴직</h2>
+<p>2026년 8월부터 어린이집 · 학교의 휴원, 휴교, 방학이나 자녀의 질병 같은 사유가 있으면 육아휴직을 <b>1주 또는 2주</b>만 쓸 수 있습니다. 1년에 한 번이고, 쓴 기간은 전체 육아휴직 기간에 들어갑니다(제19조⑥ · ⑦).
+급여는 월별 지급액을 휴직한 날수에 비례해 줍니다(시행령 제95조③). 정확한 금액은 고용센터에 확인하세요.</p>
+
+<h2>신청은 언제까지</h2>
+<p>휴직을 시작하고 1개월이 지난 때부터, <b>휴직이 끝난 뒤 12개월 안</b>에 신청해야 합니다(고용보험법 제70조②). 천재지변, 본인이나 배우자의 질병 · 부상 등으로 신청하지 못했다면 그 사유가 끝난 뒤 30일 안에 신청합니다.</p>
+<p>회사가 육아휴직을 이유로 준 돈과 급여를 더한 금액이 월 통상임금을 넘으면, 넘는 만큼 급여에서 빠집니다(시행령 제98조).</p>
+<p>휴직 기간은 근속기간에 들어갑니다. 남은 연차는 <a href="annual-leave.html">연차 계산기</a>, 퇴직금은 <a href="severance-pay.html">퇴직금 계산기</a>에서 볼 수 있습니다.</p>
+
+<div class="src"><b>근거</b><br>
+「고용보험법 시행령」 [시행 2026. 9. 18.] 대통령령 제36588호 제94조 · 제95조 · 제95조의3 · 제98조
+<a href="https://www.law.go.kr/법령/고용보험법시행령/제95조" rel="noopener">원문</a><br>
+「고용보험법」 [시행 2026. 11. 27.] 법률 제21699호 제70조
+<a href="https://www.law.go.kr/법령/고용보험법/제70조" rel="noopener">원문</a><br>
+「남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률」 [시행 2026. 11. 27.] 법률 제21700호 제19조 · 제19조의4
+<a href="https://www.law.go.kr/법령/남녀고용평등과일ㆍ가정양립지원에관한법률/제19조" rel="noopener">원문</a><br>
+2026년 12월 14일에 확인한 법령의 금액입니다. 그 뒤에 시행령이 바뀌면 2027년 금액이 달라질 수 있습니다.</div>
+
+<script>
+var CAP={g:[250,250,250,200,200,200],p:[250,250,300,350,400,450],s:[300,300,300,200,200,200]};
+function pay(k,i,w){var c=(i<=6?CAP[k][i-1]:160)*10000,x=i<=6?w:w*0.8;return Math.floor(Math.max(700000,Math.min(c,x))+1e-6)}
+function total(k,n,w){var s=0;for(var i=1;i<=n;i++)s+=pay(k,i,w);return s}
+(function(){var h='';for(var i=1;i<=18;i++)h+='<option value="'+i+'"'+(i===12?' selected':'')+'>'+i+'개월</option>';document.getElementById('n').innerHTML=h})();
+function calc(){var k=document.getElementById('k').value,n=+document.getElementById('n').value,a=val('a'),b=val('b'),o=document.getElementById('o'),t=document.getElementById('t'),w=document.getElementById('w'),two=k==='p';
+ document.getElementById('bx').style.display=two?'':'none';
+ if(!a||(two&&!b)){o.innerHTML='<div class="big">월 통상임금을 넣으세요</div>';t.innerHTML='';w.textContent='';return}
+ var A=total(k,n,a),B=two?total(k,n,b):0;
+ o.innerHTML='<div class="big">'+(two?'두 사람 합쳐 ':'모두 ')+won(A+B)+'</div>'+(two?line('본인 '+n+'개월',won(A))+line('배우자 '+n+'개월',won(B)):line('한 달 평균',won(A/n)));
+ var h='<tr><th>개월째</th><th>'+(two?'본인':'받는 돈')+'</th>'+(two?'<th>배우자</th>':'')+'<th>상한</th></tr>';
+ for(var i=1;i<=n;i++)h+='<tr><td>'+i+'</td><td>'+won(pay(k,i,a))+'</td>'+(two?'<td>'+won(pay(k,i,b))+'</td>':'')+'<td>'+(i<=6?CAP[k][i-1]+'만원':'80% · 160만원')+'</td></tr>';
+ t.innerHTML=h;
+ w.textContent=(n>12?'12개월을 넘는 기간은 추가 6개월 조건에 해당할 때만 쓸 수 있습니다. ':'')+'달을 꽉 채워 쉰 경우의 금액입니다. 원 아래는 버렸고, 실제 수급자격과 금액은 고용센터가 정합니다.'}
+['k','n','a','b'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});
+calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 법령 · 고시 · 정부 발표 원문에서 옮겼고(원문 확인 2026-12-14 · 쪽마다 아래 「근거」에 출처), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a></p>
+</footer>
+</body>
+</html>

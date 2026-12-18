@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음력 생일 · 제사 양력 날짜 찾기 — 2026 · 2027 · 2028년, 휴대폰 달력에 넣기</title>
+<meta name="description" content="음력 월일을 고르면 2026년부터 2028년까지 양력 날짜와 요일을 한 번에 보여 주고, 휴대폰 · 구글 달력에 넣을 파일을 만듭니다. 윤달 · 29일까지인 달 확인, 2027년 음력 달력표, 양력→음력 바꾸기. 한국천문연구원 자료.">
+<meta property="og:title" content="음력 생일 · 제사 양력 날짜 찾기 — 2026 · 2027 · 2028년, 휴대폰 달력에 넣기">
+<meta property="og:description" content="음력 월일을 고르면 2026년부터 2028년까지 양력 날짜와 요일을 한 번에 보여 주고, 휴대폰 · 구글 달력에 넣을 파일을 만듭니다. 윤달 · 29일까지인 달 확인, 2027년 음력 달력표, 양력→음력 바꾸기. 한국천문연구원 자료.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/lunar-date.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="index.html">2027 달라지는 것</a><nav><a href="index.html#list">계산기</a><a href="about.html">원칙</a></nav></div></header>
+<main>
+
+<h1>음력 생일 · 제사, 양력으로 언제인가</h1>
+<p class="lead">음력 월일을 한 번만 고르면 2028년 음력 섣달까지 양력 날짜와 요일이 모두 나옵니다. 달력 파일로 받아 휴대폰 달력에 넣을 수 있습니다.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="m">음력 월</label><select id="m"></select></div>
+<div><label for="d">음력 일</label><select id="d"></select></div>
+</div>
+<label for="k">무슨 날</label>
+<select id="k"><option>음력 생일</option><option>제사</option><option>음력 기념일</option></select>
+<div class="out" id="o"></div>
+<p><button id="b" type="button" style="font-size:16px;padding:10px 16px;border:0;border-radius:8px;background:#0b6e6e;color:#fff;font-weight:700;width:100%">달력 파일(.ics) 받기</button></p>
+<p class="note" id="w"></p>
+</div>
+
+<h2>양력 → 음력</h2>
+<div class="card calc">
+<label for="s">양력 날짜 (2025. 1. 29. ~ 2029. 2. 12.)</label><input id="s" type="date" value="2027-01-01" min="2025-01-29" max="2029-02-12">
+<div class="out" id="r"></div>
+</div>
+
+<h2>음력으로 정한 날 (양력 날짜)</h2>
+<div class="scroll"><table id="f"></table></div>
+
+<h2>2027년 음력 달력표</h2>
+<p>음력은 한 달이 30일(큰달)이거나 29일(작은달)입니다. 2027년 음력에는 윤달이 없습니다. 2028년에는 윤5월이 있습니다.</p>
+<div class="scroll"><table id="t"></table></div>
+
+<h2>자주 헷갈리는 것</h2>
+<ul>
+<li><b>음력 11 · 12월 생일</b>은 양력으로 다음 해에 올 때가 많습니다. 음력 2026년 12월 1일은 양력 2027년 1월 8일입니다.</li>
+<li><b>음력 30일</b>은 작은달에는 없습니다. 그런 해에는 '그 달은 29일까지'라고 표시합니다.</li>
+<li><b>제사 날짜</b>를 돌아가신 날로 할지 그 전날로 할지는 집안마다 다릅니다. 이 쪽은 고른 음력 날짜를 양력으로 바꾸기만 합니다.</li>
+<li>2024년 이전 날짜(태어난 해의 음력 생일 등)는 한국천문연구원 <a href="https://astro.kasi.re.kr/kor/life/pageView/6" rel="noopener">음양력변환계산</a>에서 찾을 수 있습니다.</li>
+</ul>
+<p>2027년 빨간 날과 연휴는 <a href="holidays-2027.html">2027 공휴일 · 연차 계산</a>에 있습니다.</p>
+
+<div class="src"><b>근거</b><br>
+한국천문연구원 달력자료(월력요항) 2025 · 2026 · 2027 · 2028년 음력표 — 달마다 큰달 · 작은달과 1일의 양력 날짜를 옮겼고, 나머지 날짜는 1일부터 하루씩 세었습니다.
+<a href="https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027" rel="noopener">원문</a></div>
+
+<script>
+var L=[[2025,1,0,30,"2025-01-29"],[2025,2,0,29,"2025-02-28"],[2025,3,0,30,"2025-03-29"],[2025,4,0,29,"2025-04-28"],[2025,5,0,29,"2025-05-27"],[2025,6,0,30,"2025-06-25"],[2025,6,1,29,"2025-07-25"],[2025,7,0,30,"2025-08-23"],[2025,8,0,29,"2025-09-22"],[2025,9,0,30,"2025-10-21"],[2025,10,0,30,"2025-11-20"],[2025,11,0,30,"2025-12-20"],[2025,12,0,29,"2026-01-19"],[2026,1,0,30,"2026-02-17"],[2026,2,0,29,"2026-03-19"],[2026,3,0,30,"2026-04-17"],[2026,4,0,29,"2026-05-17"],[2026,5,0,29,"2026-06-15"],[2026,6,0,30,"2026-07-14"],[2026,7,0,29,"2026-08-13"],[2026,8,0,30,"2026-09-11"],[2026,9,0,29,"2026-10-11"],[2026,10,0,30,"2026-11-09"],[2026,11,0,30,"2026-12-09"],[2026,12,0,30,"2027-01-08"],[2027,1,0,29,"2027-02-07"],[2027,2,0,30,"2027-03-08"],[2027,3,0,29,"2027-04-07"],[2027,4,0,30,"2027-05-06"],[2027,5,0,29,"2027-06-05"],[2027,6,0,29,"2027-07-04"],[2027,7,0,30,"2027-08-02"],[2027,8,0,29,"2027-09-01"],[2027,9,0,29,"2027-09-30"],[2027,10,0,30,"2027-10-29"],[2027,11,0,30,"2027-11-28"],[2027,12,0,30,"2027-12-28"],[2028,1,0,29,"2028-01-27"],[2028,2,0,30,"2028-02-25"],[2028,3,0,30,"2028-03-26"],[2028,4,0,29,"2028-04-25"],[2028,5,0,30,"2028-05-24"],[2028,5,1,29,"2028-06-23"],[2028,6,0,29,"2028-07-22"],[2028,7,0,30,"2028-08-20"],[2028,8,0,29,"2028-09-19"],[2028,9,0,29,"2028-10-18"],[2028,10,0,30,"2028-11-16"],[2028,11,0,30,"2028-12-16"],[2028,12,0,29,"2029-01-15"]];
+var DAY=86400000,W='일월화수목금토';
+function $(i){return document.getElementById(i)}
+function ut(s){var p=s.split('-');return Date.UTC(+p[0],+p[1]-1,+p[2])}
+function ft(t){var d=new Date(t);return d.getUTCFullYear()+'. '+(d.getUTCMonth()+1)+'. '+d.getUTCDate()+'. ('+W[d.getUTCDay()]+')'}
+function p2(n){return (n<10?'0':'')+n}
+function ymd(t){var d=new Date(t);return d.getUTCFullYear()+p2(d.getUTCMonth()+1)+p2(d.getUTCDate())}
+function sol(m,d){return L.filter(function(x){return x[0]>=2026&&x[1]===m&&!x[2]}).map(function(x){return {y:x[0],t:d<=x[3]?ut(x[4])+(d-1)*DAY:null}})}
+function today(){var n=new Date();return Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())}
+function lun(t){for(var i=0;i<L.length;i++){var a=ut(L[i][4]);if(t>=a&&t<a+L[i][3]*DAY)return {y:L[i][0],m:L[i][1],l:L[i][2],d:Math.round((t-a)/DAY)+1,n:L[i][3]}}return null}
+function dday(t){var n=Math.round((t-today())/DAY);return n===0?'오늘':n>0?n+'일 남음':'지남'}
+function calc(){var m=+$('m').value,d=+$('d').value,a=sol(m,d),nx=a.filter(function(x){return x.t!==null&&x.t>=today()})[0];
+$('o').innerHTML='<div class="big">'+(nx?ft(nx.t):'—')+'</div>'+line('다음 음력 '+m+'월 '+d+'일',nx?dday(nx.t):'표 밖')+a.map(function(x){return line('음력 '+x.y+'년 '+m+'월 '+d+'일',x.t===null?'없음(그 달은 29일까지)':ft(x.t))}).join('');
+$('w').textContent=(m===5?'2028년에는 윤5월도 있습니다. 여기서는 윤달이 아닌 5월로 계산합니다. ':'')+'달력 파일에는 오늘부터 뒤의 날짜만 하루 종일 일정으로 들어갑니다. 파일은 이 기기에서 만들어지고 어디에도 보내지 않습니다.'}
+function ics(m,d,k){var a=sol(m,d).filter(function(x){return x.t!==null&&x.t>=today()}),s=ymd(Date.now())+'T000000Z';
+return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//jja330.github.io//lunar//KO','CALSCALE:GREGORIAN'].concat([].concat.apply([],a.map(function(x){return ['BEGIN:VEVENT','UID:lunar-'+ymd(x.t)+'-'+m+'-'+d+'@jja330.github.io','DTSTAMP:'+s,'DTSTART;VALUE=DATE:'+ymd(x.t),'DTEND;VALUE=DATE:'+ymd(x.t+DAY),'SUMMARY:'+k+' (음력 '+m+'월 '+d+'일)','TRANSP:TRANSPARENT','END:VEVENT']}))).concat(['END:VCALENDAR','']).join('\r\n')}
+$('b').addEventListener('click',function(){var m=+$('m').value,d=+$('d').value,u=URL.createObjectURL(new Blob([ics(m,d,$('k').value)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='lunar-'+m+'-'+d+'.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)});
+function rev(){var v=$('s').value,x=v?lun(ut(v)):null;$('r').innerHTML=x?'<div class="big">음력 '+x.y+'년 '+(x.l?'윤':'')+x.m+'월 '+x.d+'일</div>'+line('양력',ft(ut(v)))+line('그 음력 달',x.n===30?'큰달(30일)':'작은달(29일)'):'<div class="big">표에 없는 날짜입니다</div>'}
+(function(){for(var i=1;i<=12;i++)$('m').add(new Option(i+'월',i));for(i=1;i<=30;i++)$('d').add(new Option(i+'일',i));$('m').value=1;$('d').value=15;
+var F=[['설날',1,1],['정월대보름',1,15],['부처님 오신 날',4,8],['단오',5,5],['칠석',7,7],['백중',7,15],['추석',8,15],['중양절',9,9]];
+$('f').innerHTML='<tr><th>날</th><th>음력</th><th>2026</th><th>2027</th><th>2028</th></tr>'+F.map(function(f){return '<tr><td>'+f[0]+'</td><td>'+f[1]+'. '+f[2]+'.</td>'+sol(f[1],f[2]).map(function(x){return '<td>'+ft(x.t).slice(6)+'</td>'}).join('')+'</tr>'}).join('');
+$('t').innerHTML='<tr><th>음력</th><th>1일의 양력</th><th>15일의 양력</th><th>길이</th></tr>'+L.filter(function(x){return x[0]===2027}).map(function(x){return '<tr><td>'+(x[2]?'윤':'')+x[1]+'월</td><td>'+ft(ut(x[4]))+'</td><td>'+ft(ut(x[4])+14*DAY)+'</td><td>'+x[3]+'일</td></tr>'}).join('')})();
+['m','d'].forEach(function(i){$(i).addEventListener('input',calc)});$('s').addEventListener('input',rev);calc();rev();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>이 사이트는 정보 제공용입니다. 숫자는 법령 · 고시 · 정부 발표 원문에서 옮겼고(원문 확인 2026-12-12 · 쪽마다 아래 「근거」에 출처), 계산은 화면에 식을 보인 그대로입니다.
+실제 적용 여부 · 받을 금액 · 낼 금액은 원문과 담당 기관 안내로 확인하세요. 입력한 숫자는 이 기기 브라우저 안에서만 계산되고 어디에도 보내지 않습니다.</p>
+<p><a href="index.html">처음</a> · <a href="about.html">만든 사람 · 원칙</a> · <a href="privacy.html">개인정보 처리방침</a></p>
+</footer>
+</body>
+</html>
