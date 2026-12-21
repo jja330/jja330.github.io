@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korea Severance Pay Calculator for Foreign Workers (Toejikgeum, 퇴직금)</title>
+<meta name="description" content="Calculate Korean severance pay with the Ministry of Employment and Labor&#x27;s own formula. Covers the 1-year and 15-hour rules, the 14-day deadline, and how foreign workers leaving Korea can be paid without an IRP account.">
+<meta property="og:title" content="Korea Severance Pay Calculator for Foreign Workers (Toejikgeum, 퇴직금)">
+<meta property="og:description" content="Calculate Korean severance pay with the Ministry of Employment and Labor&#x27;s own formula. Covers the 1-year and 15-hour rules, the 14-day deadline, and how foreign workers leaving Korea can be paid without an IRP account.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/en-severance-pay.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<style>body{word-break:normal}html[lang=ja] body{font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP",sans-serif}html[lang=zh-Hant] body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}.out .line b{white-space:normal;text-align:right}.calc .row{align-items:flex-end}.calc .row>div{min-width:0}</style>
+<script>function won(n){return '₩'+Math.round(n).toLocaleString('en-US')}function num(n){return Number(n).toLocaleString('en-US')}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="en.html">Korea Pay &amp; Holiday Calculators</a><nav><a href="index.html" lang="ko">한국어</a></nav></div></header>
+<main>
+
+<h1>Korea severance pay calculator (퇴직금)</h1>
+<p class="lead">This uses the Ministry of Employment and Labor's formula: <b>average daily wage × 30 × (days employed ÷ 365)</b>. The numbers already filled in are the Ministry's own example.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="s">First day of work</label><input id="s" type="date" value="2014-10-02"></div>
+<div><label for="e">Day after your last day of work</label><input id="e" type="date" value="2017-09-16"></div>
+</div>
+<div class="row">
+<div><label for="a">Total pay, last 3 months (₩, before tax)</label><input id="a" inputmode="numeric" value="7,080,000"></div>
+<div><label for="n">Calendar days in those 3 months</label><input id="n" inputmode="numeric" value="92"></div>
+</div>
+<div class="row">
+<div><label for="b">Bonuses, last 12 months (₩)</label><input id="b" inputmode="numeric" value="4,000,000"></div>
+<div><label for="c">Unused annual leave pay (₩)</label><input id="c" inputmode="numeric" value="300,000"></div>
+</div>
+<div class="row">
+<div><label for="u">Ordinary daily wage (₩, optional)</label><input id="u" inputmode="numeric" value=""></div>
+<div><label for="w">Agreed hours per week</label><input id="w" inputmode="decimal" value="40"></div>
+</div>
+<p class="note">If your pay is the same every month, enter monthly pay × 3. The calendar days are filled in from your end date and you can change them.</p>
+<div class="out" id="o"></div>
+</div>
+
+<h2>Who gets it</h2>
+<ul>
+<li>You worked for the employer for <b>at least one year</b>, and</li>
+<li>your agreed hours averaged <b>15 or more a week</b> over four weeks (Retirement Benefit Act, Art. 4(1)).</li>
+</ul>
+<p>The Act covers every workplace that employs workers, with two exceptions: businesses using only relatives who live together, and household work (Art. 3). Thirty days' average wage per year is the legal minimum, so a company can pay more (Art. 8(1)).</p>
+
+<h2>When it must be paid</h2>
+<ul>
+<li><b>Within 14 days</b> of leaving. The date can be extended only if both sides agree because of special circumstances (Art. 9(1)).</li>
+<li>Your right to claim <b>expires after 3 years</b> (Art. 10).</li>
+</ul>
+
+<h2>Leaving Korea: do you need an IRP account?</h2>
+<p>Severance pay normally has to go into an individual retirement pension (IRP) account (Art. 9(2)). One of the listed exceptions is for foreign workers: the transfer is not required if you worked in Korea on a status that permits employment, left the job, and <b>then departed Korea</b> (Enforcement Decree, Art. 3-2(1)4).</p>
+
+<h2>Departure guarantee insurance (출국만기보험)</h2>
+<p>Under the Act on the Employment of Foreign Workers, employers covered by this scheme pay each month into an insurance or trust that funds severance pay when the worker leaves Korea (Art. 13(1)).</p>
+<ul>
+<li>It must be paid <b>within 14 days of your departure</b>. If you apply after leaving, or because your visa status changed, it is within 14 days of your application (Art. 13(3)).</li>
+<li>The claim <b>expires after 3 years</b>. Unclaimed money is then moved to the Human Resources Development Service of Korea (Art. 13(4)).</li>
+</ul>
+<p>Not every foreign worker or employer is in this scheme. Ask your employer whether you are insured.</p>
+
+<h2>The formula, step by step</h2>
+<ol>
+<li><b>A</b> = total pay for the three months before you left</li>
+<li><b>B</b> = yearly bonuses × 3/12</li>
+<li><b>C</b> = unused annual leave pay × 3/12</li>
+<li><b>Average daily wage</b> = (A + B + C) ÷ calendar days in those three months. If your ordinary daily wage is higher, that is used instead (Labor Standards Act, Art. 2(2)).</li>
+<li><b>Severance pay</b> = average daily wage × 30 × (days employed ÷ 365)</li>
+</ol>
+<p class="note">This page does not calculate retirement income tax or the balance of a company retirement pension (DB or DC). Company rules may lead to a different amount.</p>
+
+<div class="src"><b>Sources (Korean)</b><br>
+Ministry of Employment and Labor severance pay calculation and example
+<a href="https://www.moel.go.kr/retirementpayCal.do" rel="noopener">original</a><br>
+Employee Retirement Benefit Security Act (근로자퇴직급여 보장법), in force 18 Sep 2026, Act No. 21475, Arts. 3, 4, 8, 9, 10
+<a href="https://www.law.go.kr/법령/근로자퇴직급여보장법" rel="noopener">original</a><br>
+Its Enforcement Decree, in force 24 Mar 2026, Presidential Decree No. 36220, Art. 3-2
+<a href="https://www.law.go.kr/법령/근로자퇴직급여보장법시행령" rel="noopener">original</a><br>
+Act on the Employment of Foreign Workers (외국인근로자의 고용 등에 관한 법률), in force 10 Dec 2026, Act No. 21786, Art. 13
+<a href="https://www.law.go.kr/법령/외국인근로자의고용등에관한법률" rel="noopener">original</a></div>
+
+<script>
+var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],DAY=86400000,nEdited=false;
+function pd(v){var p=String(v).split('-');return p.length===3?Date.UTC(+p[0],+p[1]-1,+p[2]):null}
+function ft(t){var d=new Date(t);return d.getUTCDate()+' '+MON[d.getUTCMonth()]+' '+d.getUTCFullYear()}
+function addM(t,k){var d=new Date(t),y=d.getUTCFullYear(),m=d.getUTCMonth()+k;return Date.UTC(y,m,Math.min(d.getUTCDate(),new Date(Date.UTC(y,m+1,0)).getUTCDate()))}
+function fl(x){return '₩'+Math.floor(x+1e-9).toLocaleString('en-US')}
+function r2(x){return '₩'+(Math.floor(x*100+1e-6)/100).toLocaleString('en-US')}
+function fillN(){var e=pd(document.getElementById('e').value);if(!e||nEdited)return;document.getElementById('n').value=Math.round((e-addM(e,-3))/DAY)}
+function calc(){var s=pd(document.getElementById('s').value),e=pd(document.getElementById('e').value),o=document.getElementById('o');
+if(!s||!e||e<=s){o.innerHTML='<div class="big">Check the dates</div>';return}
+var days=Math.round((e-s)/DAY),w=val('w'),A=val('a'),N=val('n'),B=val('b')*3/12,C=val('c')*3/12,U=val('u'),d=new Date(s),one=Date.UTC(d.getUTCFullYear()+1,d.getUTCMonth(),d.getUTCDate()),per=line('Days employed',num(days));
+if(e<one){o.innerHTML='<div class="big">Not eligible yet</div>'+per+line('Why','Under one year (Art. 4(1)). One year is reached on '+ft(one));return}
+if(w<15){o.innerHTML='<div class="big">Not eligible</div>'+per+line('Why','Under 15 hours a week on average (Art. 4(1))');return}
+if(!N){o.innerHTML='<div class="big">Enter the calendar days</div>';return}
+var avg=(A+B+C)/N,base=Math.max(avg,U);
+o.innerHTML='<div class="big">'+fl(base*30*days/365)+'</div>'+per+line('Three-month period',ft(addM(e,-3))+' to '+ft(e-DAY))+line('A + B + C',r2(A)+' + '+r2(B)+' + '+r2(C))+line('Average daily wage',r2(avg))+(U>avg?line('Wage used','Ordinary daily wage '+r2(U)+' (higher)'):'')+line('Formula',r2(base)+' × 30 × ('+num(days)+' ÷ 365)');}
+document.getElementById('n').addEventListener('input',function(){nEdited=true;calc()});
+document.getElementById('e').addEventListener('input',function(){nEdited=false;fillN();calc()});
+['s','a','b','c','u','w'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>General information, not legal advice. Numbers were copied from the Korean originals listed on each page (checked 2026-12-19). Confirm what applies to you with the original text or the responsible agency. What you type stays in your browser.</p>
+<p><a href="en.html">Home</a> · <a href="en-privacy.html">Privacy policy</a></p>
+</footer>
+</body>
+</html>
