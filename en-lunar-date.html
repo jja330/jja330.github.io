@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korean Lunar Calendar Converter 2026-2028: lunar birthdays, Seollal, Chuseok</title>
+<meta name="description" content="Convert a Korean lunar date to the solar calendar for 2026, 2027 and 2028, or a solar date to lunar. Find a parent-in-law&#x27;s lunar birthday or a jesa date and save it to your phone calendar.">
+<meta property="og:title" content="Korean Lunar Calendar Converter 2026-2028: lunar birthdays, Seollal, Chuseok">
+<meta property="og:description" content="Convert a Korean lunar date to the solar calendar for 2026, 2027 and 2028, or a solar date to lunar. Find a parent-in-law&#x27;s lunar birthday or a jesa date and save it to your phone calendar.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/en-lunar-date.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<style>body{word-break:normal}html[lang=ja] body{font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP",sans-serif}html[lang=zh-Hant] body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}.out .line b{white-space:normal;text-align:right}.calc .row{align-items:flex-end}.calc .row>div{min-width:0}</style>
+<script>function won(n){return '₩'+Math.round(n).toLocaleString('en-US')}function num(n){return Number(n).toLocaleString('en-US')}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="en.html">Korea Pay &amp; Holiday Calculators</a><nav><a href="index.html" lang="ko">한국어</a></nav></div></header>
+<main>
+
+<h1>Korean lunar calendar converter</h1>
+<p class="lead">Many Korean families keep birthdays and ancestral rites (<i>jesa</i>, 제사) by the lunar calendar, so the date moves every year. Pick the lunar date once to see when it falls in 2026, 2027 and 2028.</p>
+
+<div class="card calc">
+<div class="row">
+<div><label for="m">Lunar month</label><select id="m"></select></div>
+<div><label for="d">Lunar day</label><select id="d"></select></div>
+</div>
+<label for="k">What is it for?</label>
+<select id="k"><option>Lunar birthday</option><option>Jesa (ancestral rite)</option><option>Lunar anniversary</option></select>
+<div class="out" id="o"></div>
+<p><button id="b" type="button" style="font-size:16px;padding:10px 16px;border:0;border-radius:8px;background:#0b6e6e;color:#fff;font-weight:700;width:100%">Save to calendar (.ics)</button></p>
+<p class="note">The calendar file holds upcoming dates only, as all-day events. It is made on your device.</p>
+</div>
+
+<h2>Solar date to lunar date</h2>
+<div class="card calc">
+<label for="s">Solar date (29 Jan 2025 to 12 Feb 2029)</label><input id="s" type="date" value="2027-01-01" min="2025-01-29" max="2029-02-12">
+<div class="out" id="r"></div>
+</div>
+
+<h2>Traditional days set by the lunar calendar</h2>
+<div class="scroll"><table id="f"></table></div>
+
+<h2>Good to know</h2>
+<ul>
+<li><b>Lunar months 11 and 12</b> often fall in the next solar year. Lunar 1 December 2026 is 8 January 2027.</li>
+<li><b>Day 30 does not exist every year.</b> A lunar month has 29 or 30 days.</li>
+<li><b>Leap months:</b> 2028 has an extra fifth month. This page uses the regular fifth month.</li>
+<li><b>Jesa:</b> families differ on whether to hold it on the date of death or the day before, so ask which date your family uses.</li>
+</ul>
+<p>For days off, see <a href="en-holidays-2027.html">South Korea public holidays 2027</a>.</p>
+
+<div class="src"><b>Source (Korean)</b><br>
+Korea Astronomy and Space Science Institute, calendar data for 2025 to 2028. The first day and length of each lunar month come from its tables, and the other days are counted from there.
+<a href="https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027" rel="noopener">original</a></div>
+
+<script>
+var L=[[2025,1,0,30,"2025-01-29"],[2025,2,0,29,"2025-02-28"],[2025,3,0,30,"2025-03-29"],[2025,4,0,29,"2025-04-28"],[2025,5,0,29,"2025-05-27"],[2025,6,0,30,"2025-06-25"],[2025,6,1,29,"2025-07-25"],[2025,7,0,30,"2025-08-23"],[2025,8,0,29,"2025-09-22"],[2025,9,0,30,"2025-10-21"],[2025,10,0,30,"2025-11-20"],[2025,11,0,30,"2025-12-20"],[2025,12,0,29,"2026-01-19"],[2026,1,0,30,"2026-02-17"],[2026,2,0,29,"2026-03-19"],[2026,3,0,30,"2026-04-17"],[2026,4,0,29,"2026-05-17"],[2026,5,0,29,"2026-06-15"],[2026,6,0,30,"2026-07-14"],[2026,7,0,29,"2026-08-13"],[2026,8,0,30,"2026-09-11"],[2026,9,0,29,"2026-10-11"],[2026,10,0,30,"2026-11-09"],[2026,11,0,30,"2026-12-09"],[2026,12,0,30,"2027-01-08"],[2027,1,0,29,"2027-02-07"],[2027,2,0,30,"2027-03-08"],[2027,3,0,29,"2027-04-07"],[2027,4,0,30,"2027-05-06"],[2027,5,0,29,"2027-06-05"],[2027,6,0,29,"2027-07-04"],[2027,7,0,30,"2027-08-02"],[2027,8,0,29,"2027-09-01"],[2027,9,0,29,"2027-09-30"],[2027,10,0,30,"2027-10-29"],[2027,11,0,30,"2027-11-28"],[2027,12,0,30,"2027-12-28"],[2028,1,0,29,"2028-01-27"],[2028,2,0,30,"2028-02-25"],[2028,3,0,30,"2028-03-26"],[2028,4,0,29,"2028-04-25"],[2028,5,0,30,"2028-05-24"],[2028,5,1,29,"2028-06-23"],[2028,6,0,29,"2028-07-22"],[2028,7,0,30,"2028-08-20"],[2028,8,0,29,"2028-09-19"],[2028,9,0,29,"2028-10-18"],[2028,10,0,30,"2028-11-16"],[2028,11,0,30,"2028-12-16"],[2028,12,0,29,"2029-01-15"]];
+var DAY=86400000,WK=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function $(i){return document.getElementById(i)}
+function ut(s){var p=s.split('-');return Date.UTC(+p[0],+p[1]-1,+p[2])}
+function ft(t){var d=new Date(t);return WK[d.getUTCDay()]+' '+d.getUTCDate()+' '+MO[d.getUTCMonth()]+' '+d.getUTCFullYear()}
+function ymd(t){return new Date(t).toISOString().slice(0,10).replace(/-/g,'')}
+function sol(m,d){return L.filter(function(x){return x[0]>=2026&&x[1]===m&&!x[2]}).map(function(x){return {y:x[0],t:d<=x[3]?ut(x[4])+(d-1)*DAY:null}})}
+function today(){var n=new Date();return Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())}
+function up(m,d){return sol(m,d).filter(function(x){return x.t!==null&&x.t>=today()})}
+function left(t){var n=Math.round((t-today())/DAY);return n===0?'today':n===1?'1 day to go':n+' days to go'}
+function calc(){var m=+$('m').value,d=+$('d').value,nx=up(m,d)[0];
+$('o').innerHTML='<div class="big">'+(nx?ft(nx.t):'No more dates in this table')+'</div>'+(nx?line('Next date',left(nx.t)):'')+sol(m,d).map(function(x){return line('Lunar year '+x.y,x.t===null?'No day 30 that month':ft(x.t))}).join('')}
+function ics(m,d,k){var s=ymd(Date.now())+'T000000Z',o=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//jja330.github.io//lunar//EN','CALSCALE:GREGORIAN'];
+up(m,d).forEach(function(x){o.push('BEGIN:VEVENT','UID:lunar-en-'+ymd(x.t)+'-'+m+'-'+d+'@jja330.github.io','DTSTAMP:'+s,'DTSTART;VALUE=DATE:'+ymd(x.t),'DTEND;VALUE=DATE:'+ymd(x.t+DAY),'SUMMARY:'+k+' (lunar month '+m+' day '+d+')','TRANSP:TRANSPARENT','END:VEVENT')});
+return o.concat(['END:VCALENDAR','']).join('\r\n')}
+$('b').addEventListener('click',function(){var m=+$('m').value,d=+$('d').value,u=URL.createObjectURL(new Blob([ics(m,d,$('k').value)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='lunar-'+m+'-'+d+'.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)});
+function rev(){var v=$('s').value,t=v?ut(v):null,x=null;if(t!==null)L.forEach(function(q){var a=ut(q[4]);if(t>=a&&t<a+q[3]*DAY)x={q:q,d:Math.round((t-a)/DAY)+1}});
+$('r').innerHTML=x?'<div class="big">Lunar month '+x.q[1]+(x.q[2]?' (leap)':'')+', day '+x.d+'</div>'+line('Lunar year',x.q[0])+line('Solar date',ft(t)):'<div class="big">Outside the table</div>'}
+(function(){for(var i=1;i<=12;i++)$('m').add(new Option('Month '+i,i));for(i=1;i<=30;i++)$('d').add(new Option('Day '+i,i));$('m').value=1;$('d').value=15;
+var F=[['Seollal (Lunar New Year)',1,1],['Daeboreum (first full moon)',1,15],["Buddha's Birthday",4,8],['Dano',5,5],['Chilseok',7,7],['Chuseok',8,15]];
+$('f').innerHTML='<tr><th>Day</th><th>Lunar month / day</th><th>2026</th><th>2027</th><th>2028</th></tr>'+F.map(function(f){return '<tr><td>'+f[0]+'</td><td>'+f[1]+' / '+f[2]+'</td>'+sol(f[1],f[2]).map(function(x){return '<td>'+ft(x.t).slice(0,-5)+'</td>'}).join('')+'</tr>'}).join('')})();
+['m','d'].forEach(function(i){$(i).addEventListener('input',calc)});$('s').addEventListener('input',rev);calc();rev();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>General information, not legal advice. Numbers were copied from the Korean originals listed on each page (checked 2026-12-12). Confirm what applies to you with the original text or the responsible agency. What you type stays in your browser.</p>
+<p><a href="en.html">Home</a> · <a href="en-privacy.html">Privacy policy</a></p>
+</footer>
+</body>
+</html>
