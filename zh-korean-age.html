@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>韓國年齡計算機：滿歲、虛歲、幾歲可以買酒（附韓國法律原文）</title>
+<meta name="description" content="輸入出生日期，一次算出在韓國的滿歲、虛歲（세는 나이）與年歲（연 나이），並顯示從哪一天起可以買酒。依據韓國法律原文。">
+<meta property="og:title" content="韓國年齡計算機：滿歲、虛歲、幾歲可以買酒（附韓國法律原文）">
+<meta property="og:description" content="輸入出生日期，一次算出在韓國的滿歲、虛歲（세는 나이）與年歲（연 나이），並顯示從哪一天起可以買酒。依據韓國法律原文。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://jja330.github.io/zh-korean-age.html">
+<link rel="alternate" hreflang="en" href="https://jja330.github.io/en-korean-age.html">
+<link rel="alternate" hreflang="ja" href="https://jja330.github.io/ja-korean-age.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://jja330.github.io/zh-korean-age.html">
+<meta name="naver-site-verification" content="1cb7097ca5dc18a02618047e97d6bd68cc29426a">
+<meta name="google-site-verification" content="a-7F25OGS4VeweUMUjiRLcCDHC0JO2QhUWsWyMtXbtQ">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#16353a">
+<link rel="stylesheet" href="style.css">
+<script src="common.js"></script>
+<style>body{word-break:normal}html[lang=ja] body{font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP",sans-serif}html[lang=zh-Hant] body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}.out .line b{white-space:normal;text-align:right}.calc .row{align-items:flex-end}.calc .row>div{min-width:0}</style>
+<script>function won(n){return '₩'+Math.round(n).toLocaleString('en-US')}function num(n){return Number(n).toLocaleString('en-US')}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7196497021167065" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S1DCMVXQGH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname==='jja330.github.io'&&!/[?&]noga\b/.test(location.search))gtag('config','G-S1DCMVXQGH');</script>
+</head>
+<body>
+<header class="top"><div class="in"><a href="zh-holidays-2027.html">韓國假日・年齡計算</a><nav><a href="en-korean-age.html" lang="en" hreflang="en">English</a><a href="ja-korean-age.html" lang="ja" hreflang="ja">日本語</a></nav></div></header>
+<main>
+
+<h1>韓國年齡計算機</h1>
+<p class="lead">韓國有三種算年齡的方式。法律上用的是<b>滿歲</b>，但聊天時仍可能聽到虛歲，而能不能買酒則看<b>出生年份</b>。</p>
+<div class="card calc">
+<div class="row">
+<div><label for="b">出生日期</label><input id="b" type="date" value="2000-06-15" min="1900-01-01"></div>
+<div><label for="t">計算到哪一天</label><input id="t" type="date"></div>
+</div>
+<div class="out" id="o"></div>
+</div>
+<h2>三種年齡</h2>
+<div class="scroll"><table>
+<tr><th>年齡</th><th>算法</th><th>用在哪裡</th></tr>
+<tr><td>滿歲（만 나이）</td><td>出生時 0 歲，每年生日加 1 歲</td><td>法律與行政事務（另有規定者除外）</td></tr>
+<tr><td>虛歲（세는 나이）</td><td>出生時 1 歲，每年 1 月 1 日加 1 歲</td><td>日常對話</td></tr>
+<tr><td>年歲（연 나이）</td><td>今年 − 出生年</td><td>菸酒販售</td></tr>
+</table></div>
+<h2>韓國取消虛歲了嗎？</h2>
+<p>韓國《民法》與《行政基本法》都規定，年齡從出生日起算，以滿歲計算。這段條文來自 2022 年 12 月的修法。朋友之間聊天要用虛歲，法律並沒有禁止。</p>
+<h2>在韓國幾歲可以買酒？</h2>
+<p>從<b>滿 19 歲那一年的 1 月 1 日</b>起就可以，即使生日在 12 月也一樣。《青少年保護法》禁止把菸酒賣給未滿 19 歲的人，但排除「已迎來滿 19 歲當年 1 月 1 日」的人。以 2027 年來說，就是 <b>2008 年以前（含）出生的人</b>。條文沒有依國籍區分。賣方必須確認年齡，記得帶護照等證件。</p>
+<p>《民法》上的成年則是滿 19 歲，以生日當天為準。</p>
+<h2>和台灣的虛歲一樣嗎？</h2>
+<p>韓國的算法是每年<b>國曆 1 月 1 日</b>加一歲，公式是 <span class="formula">今年 − 出生年 + 1</span>。如果你家的虛歲是過農曆年才加一歲，年初的結果可能會差一歲。</p>
+<h2>入學年份</h2>
+<p>滿 6 歲那一年的隔年 3 月 1 日上小學（家長可選擇提早或延後一年），所以同一年出生的人通常是同一屆。</p>
+<p>正在安排行程的話，也可以看看<a href="zh-holidays-2027.html">韓國 2027 國定假日與連假</a>。</p>
+<div class="src"><b>依據（韓文原文）</b><br>
+《民法》（민법）2026 年 3 月 17 日施行，法律第 21454 號，第 4 條、第 158 條 <a href="https://www.law.go.kr/법령/민법/제158조" rel="noopener">原文</a><br>
+《行政基本法》（행정기본법）2026 年 3 月 19 日施行，法律第 20824 號，第 7 條之 2 <a href="https://www.law.go.kr/법령/행정기본법" rel="noopener">原文</a><br>
+《青少年保護法》（청소년 보호법）2026 年 10 月 8 日施行，法律第 21537 號，第 2 條、第 28 條 <a href="https://www.law.go.kr/법령/청소년보호법" rel="noopener">原文</a><br>
+《初、中等教育法》（초ㆍ중등교육법）2026 年 11 月 20 日施行，法律第 21659 號，第 13 條 <a href="https://www.law.go.kr/법령/초ㆍ중등교육법" rel="noopener">原文</a></div>
+<script>
+var T={"bad": "請確認日期", "big": "在韓國法律上是 # 歲", "n": "# 歲", "intl": "滿歲（法律上）", "trad": "虛歲", "year": "年歲", "drink": "購買菸酒", "yes": "# 年 1 月 1 日起可以", "no": "# 年 1 月 1 日起", "school": "上小學", "mar": "# 年 3 月"};
+function g(i){return document.getElementById(i)}
+function ymd(v){var p=String(v).split('-').map(Number);return p.length===3&&p[0]>999?p:null}
+(function(){var n=new Date(),z=function(x){return ('0'+x).slice(-2)};g('t').value=n.getFullYear()+'-'+z(n.getMonth()+1)+'-'+z(n.getDate())})();
+function ages(b,t){var a=t[0]-b[0];return {intl:a-((t[1]<b[1]||(t[1]===b[1]&&t[2]<b[2]))?1:0),year:a,trad:a+1}}
+function f(s,x){return s.replace('#',x)}
+function calc(){var b=ymd(g('b').value),t=ymd(g('t').value),o=g('o');
+if(!b||!t||t[0]*1e4+t[1]*100+t[2]<b[0]*1e4+b[1]*100+b[2]){o.innerHTML='<div class="big">'+T.bad+'</div>';return}
+var a=ages(b,t),ok=t[0]>=b[0]+19;
+o.innerHTML='<div class="big">'+f(T.big,a.intl)+'</div>'+line(T.intl,f(T.n,a.intl))+line(T.trad,f(T.n,a.trad))+line(T.year,f(T.n,a.year))+line(T.drink,f(ok?T.yes:T.no,b[0]+19))+line(T.school,f(T.mar,b[0]+7))}
+['b','t'].forEach(function(i){g(i).addEventListener('input',calc)});calc();
+</script>
+
+<div class="ad-slot" data-ad="bottom"></div>
+</main>
+<footer>
+<p>本頁僅供一般參考。數字抄自各頁所列的韓文原文（確認日 2026-12-19）。中文為本站翻譯，以韓文原文為準。您輸入的內容只在自己的瀏覽器中計算。</p>
+<p><a href="zh-holidays-2027.html">首頁</a> · <a href="en-about.html">關於本站・聯絡（英文）</a> · <a href="en-privacy.html">隱私權政策（英文）</a></p>
+</footer>
+</body>
+</html>
