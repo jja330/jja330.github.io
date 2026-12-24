@@ -22,7 +22,7 @@ h3{font-size:17px;margin:18px 0 6px}
 .out .big{font-size:26px;font-weight:800;color:var(--acc)}
 .out .line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #b9d8d5;padding:6px 0}
 .out .line:last-child{border-bottom:0}
-.out .line b{white-space:nowrap}
+.out .line b{white-space:normal;text-align:right}
 table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
 th,td{border:1px solid var(--line);padding:7px 8px;text-align:right}
 th{background:#f0efe9;text-align:center}
