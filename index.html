@@ -25,20 +25,33 @@
 <header class="top"><div class="in"><a href="index.html">일하는 사람의 돈 · 휴가</a><nav><a href="index.html#list">계산기</a><a href="blog.html">연구 · 해설</a><a href="about.html">소개</a><a href="contact.html">문의</a><a href="en.html" lang="en">English</a></nav></div></header>
 <main>
 
-<h1>일하는 사람의 돈 · 휴가</h1>
-<p class="lead">받을 돈과 쉴 날을 <b>법령 원문의 식</b>으로 계산합니다. 계산만으로 풀리지 않는 질문은 <b>논문과 판례를 직접 읽고</b> 답합니다.</p>
+<h1>받을 돈과 쉴 날, 법&nbsp;원문대로 계산합니다</h1>
+<p class="lead">월급을 넣으면 2027년에 4대보험으로 얼마가 빠지는지 바로 나옵니다. 계산만으로 풀리지 않는 질문은 논문과 판례를 직접 읽고 답합니다.</p>
+
+<div class="card calc">
+<label for="m">내 월급(세전 · 비과세 뺀 금액)</label><input id="m" inputmode="numeric" autocomplete="off" value="3,000,000">
+<div class="out slip" id="o" aria-live="polite"></div>
+<p style="font-size:15px;margin:14px 0 0">소득세와 지방소득세는 넣지 않았습니다. 장기요양과 고용보험은 정부가 발표한 2027년 값이고, 시행령 개정은 확인 전입니다. <a href="insurance-2027.html">2026년과 비교하고 근거 보기</a></p>
+</div>
 
 <h2 id="list">계산기 · 표</h2>
+<h3>월급을 받을 때</h3>
 <div class="grid">
-<a class="card" href="holidays-2027.html"><b>2027 공휴일 · 연휴 계산기</b><span>연차 2일로 추석 9일? — 내 연차로 최장 연휴 찾기</span></a>
 <a class="card" href="minimum-wage.html"><b>최저임금 월급 계산기</b><span>시급 10,700원 · 월 2,236,300원 — 내 시간으로 계산</span></a>
 <a class="card" href="insurance-2027.html"><b>2027 4대보험 계산기</b><span>월급에서 얼마 빠지나 — 2026년과 나란히</span></a>
 <a class="card" href="weekly-holiday-pay.html"><b>주휴수당 계산기</b><span>주 20시간이면 얼마? — 2027 시급으로 계산</span></a>
-<a class="card" href="annual-leave.html"><b>연차 계산기</b><span>입사일만 넣으면 — 15일 · 2년마다 1일 · 25일 한도</span></a>
-<a class="card" href="unemployment-benefit.html"><b>실업급여 계산기</b><span>하루 얼마 · 며칠 · 늦어도 언제까지 신고 — 2026 · 2027 퇴직</span></a>
-<a class="card" href="parental-leave.html"><b>육아휴직 급여 계산기</b><span>달마다 얼마 — 일반 · 부모 함께 · 한부모</span></a>
-<a class="card" href="severance-pay.html"><b>퇴직금 계산기</b><span>입사일 · 퇴직일 · 3개월 임금 — 고용노동부 식 그대로</span></a>
 <a class="card" href="pension.html"><b>국민연금 보험료 계산기</b><span>직장 4.75% → 5.00% · 지역 9.5% → 10% — 얼마 더 내나</span></a>
+</div>
+<h3>쉴 때</h3>
+<div class="grid">
+<a class="card" href="holidays-2027.html"><b>2027 공휴일 · 연휴 계산기</b><span>연차 2일로 추석 9일? — 내 연차로 최장 연휴 찾기</span></a>
+<a class="card" href="annual-leave.html"><b>연차 계산기</b><span>입사일만 넣으면 — 15일 · 2년마다 1일 · 25일 한도</span></a>
+<a class="card" href="parental-leave.html"><b>육아휴직 급여 계산기</b><span>달마다 얼마 — 일반 · 부모 함께 · 한부모</span></a>
+</div>
+<h3>그만둘 때</h3>
+<div class="grid">
+<a class="card" href="severance-pay.html"><b>퇴직금 계산기</b><span>입사일 · 퇴직일 · 3개월 임금 — 고용노동부 식 그대로</span></a>
+<a class="card" href="unemployment-benefit.html"><b>실업급여 계산기</b><span>하루 얼마 · 며칠 · 늦어도 언제까지 신고 — 2026 · 2027 퇴직</span></a>
 </div>
 
 <h2>연구 · 해설</h2>
@@ -46,6 +59,7 @@
 <a class="card" href="blog-short-hours-study.html"><b>주 15시간 미만 계약은 왜 늘었나</b><span>KDI 연구 · 5분 차이로 달라지는 한 주 임금</span></a>
 <a class="card" href="blog-vacation-effect.html"><b>휴가 효과는 얼마나 갈까</b><span>논문 3편 — 길이, 장소, 휴가 중 업무</span></a>
 <a class="card" href="blog-probation-minimum-wage.html"><b>수습기간 최저임금, 깎아도 되는 경우는?</b><span>계약 1년 · 3개월 · 단순노무 — 세 가지를 확인하세요</span></a>
+<a class="card" href="blog-severance-under-one-year.html"><b>1년 미만 퇴직금, 며칠 모자라면?</b><span>입사일을 넣으면 1년이 되는 날이 나옵니다</span></a>
 </div>
 
 <h2>내 상황으로 찾기</h2>
@@ -81,6 +95,17 @@
 뒤의 숫자에는 '확인 전'이라고 적었고, <a href="insurance-2027.html">4대보험 계산기</a>에서는 두 가지를 골라 볼 수 있습니다. 숫자와 논문을 싣는 원칙은 <a href="about.html">만든 사람 · 원칙</a>에, 틀린 곳을 알려 주는 방법은 <a href="contact.html">문의</a>에 있습니다.</p>
 
 <div class="src">모든 숫자의 출처는 각 쪽 아래 「근거」 칸에 법령 · 판례 · 논문의 이름과 원문 주소로 적었습니다.</div>
+
+<script>
+var LO=410000,HI=6590000,CARE_LAW=false,EMP_LAW=false;
+var R26={pen:475,care:1314,emp:90},R27={pen:500,care:1390,emp:100};
+function four(m,r){var b=Math.min(Math.max(m,LO),HI),p=Math.floor(b*r.pen/10000+1e-6),h=Math.floor(m*719/20000+1e-6),c=Math.floor(h*r.care/10000+1e-6),e=Math.floor(m*r.emp/10000+1e-6);return [p,h,c,e,p+h+c+e]}
+function slip(){var m=val('m'),o=document.getElementById('o');
+if(!m){o.innerHTML='<div class="line"><span>월급을 숫자로 넣어 주세요</span></div>';return}
+var a=four(m,R27);
+o.innerHTML=line('월급',won(m))+['국민연금','건강보험','장기요양','고용보험'].map(function(x,i){return line(x,'−'+won(a[i]))}).join('')+'<div class="big"><small>세금 떼기 전 받는 돈</small><span>'+won(m-a[4])+'</span></div>'}
+document.getElementById('m').addEventListener('input',slip);slip();
+</script>
 
 <div class="ad-slot" data-ad="bottom"></div>
 </main>
