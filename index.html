@@ -31,7 +31,7 @@
 <div class="card calc">
 <label for="m">내 월급(세전 · 비과세 뺀 금액)</label><input id="m" inputmode="numeric" autocomplete="off" value="3,000,000">
 <div class="out slip" id="o" aria-live="polite"></div>
-<p style="font-size:15px;margin:14px 0 0">소득세와 지방소득세는 넣지 않았습니다. 장기요양과 고용보험은 정부가 발표한 2027년 값이고, 시행령 개정은 확인 전입니다. <a href="insurance-2027.html">2026년과 비교하고 근거 보기</a></p>
+<p style="font-size:15px;margin:14px 0 0">소득세와 지방소득세는 넣지 않았습니다. 고용보험은 정부가 발표한 2027년 값이고, 시행령 개정은 확인 전입니다. <a href="insurance-2027.html">2026년과 비교하고 근거 보기</a></p>
 </div>
 
 <h2 id="list">계산기 · 표</h2>
@@ -78,7 +78,7 @@
 <tr><td>최저임금</td><td>2027. 1. 1.</td><td>시간급 10,320원 → <b>10,700원</b>. 월 환산 2,236,300원(주 40시간 · 209시간)</td></tr>
 <tr><td>국민연금 보험료율</td><td>2027. 1. 1.</td><td>직장인 본인 몫 4.75% → <b>5.00%</b>. 2033년까지 해마다 올라 6.5%가 됩니다.</td></tr>
 <tr><td>건강보험료율</td><td>2027. 1. 1.</td><td>7.19% 그대로(근로자 몫 3.595%)</td></tr>
-<tr><td>장기요양보험료율</td><td>2027. 1. 1.</td><td>0.9448% → 0.9994%. 보건복지부 발표 · 시행령 개정 확인 전</td></tr>
+<tr><td>장기요양보험료율</td><td>2027. 1. 1.</td><td>0.9448% → 0.9994%. 「노인장기요양보험법 시행령」 제4조(2026. 12. 29. 공포)</td></tr>
 <tr><td>고용보험료율</td><td>2027년</td><td>근로자 몫 0.9% → 1.0% 방안. 고용노동부 발표 · 시행령 개정 확인 전</td></tr>
 <tr><td>연차 시간 단위 사용</td><td>2027. 6. 10.</td><td>근로기준법 제60조 개정 시행. 몇 시간 단위인지는 대통령령에서 정합니다.</td></tr>
 <tr><td>국민연금 상한 · 하한</td><td>2027년 7월분</td><td>지금 값(41만원 · 659만원)은 6월분까지입니다.</td></tr>
@@ -91,13 +91,13 @@
 </ul>
 
 <h2>숫자마다 상태가 다릅니다</h2>
-<p>같은 2027년 숫자라도 <b>법령 · 고시에 이미 적힌 것</b>과 <b>정부가 발표했지만 법령이 아직 바뀌지 않은 것</b>이 있습니다. 최저임금과 국민연금 보험료율은 앞의 것이고, 장기요양보험료율과 고용보험료율은 뒤의 것입니다.
+<p>같은 2027년 숫자라도 <b>법령 · 고시에 이미 적힌 것</b>과 <b>정부가 발표했지만 법령이 아직 바뀌지 않은 것</b>이 있습니다. 최저임금과 국민연금 · 장기요양보험료율은 앞의 것이고, 고용보험료율은 뒤의 것입니다.
 뒤의 숫자에는 '확인 전'이라고 적었고, <a href="insurance-2027.html">4대보험 계산기</a>에서는 두 가지를 골라 볼 수 있습니다. 숫자와 논문을 싣는 원칙은 <a href="about.html">만든 사람 · 원칙</a>에, 틀린 곳을 알려 주는 방법은 <a href="contact.html">문의</a>에 있습니다.</p>
 
 <div class="src">모든 숫자의 출처는 각 쪽 아래 「근거」 칸에 법령 · 판례 · 논문의 이름과 원문 주소로 적었습니다.</div>
 
 <script>
-var LO=410000,HI=6590000,CARE_LAW=false,EMP_LAW=false;
+var LO=410000,HI=6590000,CARE_LAW=true,EMP_LAW=false;
 var R26={pen:475,care:1314,emp:90},R27={pen:500,care:1390,emp:100};
 function four(m,r){var b=Math.min(Math.max(m,LO),HI),p=Math.floor(b*r.pen/10000+1e-6),h=Math.floor(m*719/20000+1e-6),c=Math.floor(h*r.care/10000+1e-6),e=Math.floor(m*r.emp/10000+1e-6);return [p,h,c,e,p+h+c+e]}
 function slip(){var m=val('m'),o=document.getElementById('o');
